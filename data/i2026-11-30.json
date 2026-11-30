@@ -1,0 +1,2343 @@
+{
+  "issue": {
+    "id": "i2026-11-30",
+    "date": "2026-11-30",
+    "mode": "daily",
+    "chip": "30.11",
+    "count": 42,
+    "lead_id": "n261130-01",
+    "period_start": "2026-11-27T07:45:02.381190+03:00",
+    "period_end": "2026-11-30T07:45:02.516153+03:00",
+    "generated_at": "2026-11-30T07:47:31.112485+03:00",
+    "period_label": "27.11 07:45 — 30.11 07:45",
+    "intro": "",
+    "coverage_note": "Найдены только две новые истории; ориентир пять на направление и десять для Short Media не достигнут. Утро понедельника после выходных и старт Content London: коммишны появятся позже в течение дня.\nowner_picks пуст, обрабатывать нечего.\nDeadline, Variety, Realscreen (403) и tbivision закрыты; Realscreen использован только по поиску.\nКороткие форматы: поиск не нашёл свежих новых кейсов за ночь, кроме уже вошедших.\nSport, Event, Scripted, Branded: новых подтверждённых историй за ночь не нашлось.\nКорея, Индия, Латинская Америка и Россия проверены лишь выборочно поиском; прямые страницы YouTube Blog, Tudum, France TV/Slash не открывались.\nДля Another Zone видео и обложка не подтверждены, нужна иллюстрация Fresh Juice; дата публикации релиза PR TIMES не определена.\nДля Spencer Matthews режиссёр и трейлер не подтверждены, первоисточник — пресс-релиз на TVZoneUK, а не страница Disney.\nВечерние недочёты (Sonnental: Peter Kurth указан THR и дата 26 ноября; Hannawald: расхождение 2 и 3 января; ABEMA NJPW: убрать «с Тайным архивом»; ESPN/WWE: смягчить заголовок; ITV/Invictus: «получил права» вместо «купил»; Disney+/RTL: добавить отдельный источник) нужно применить в вечерних карточках перед публикацией.\nПроверены 2 карточки. Первоисточники открыты: PR TIMES и CyberAgent (ABEMA), страница TVZoneUK (Disney+). Realscreen вернул пустой текст, поэтому служит только косвенным подтверждением. Дополнительно сделаны два веб-поиска.\n\nABEMA: пресс-релиз датирован 20.11.2026, до окна, но премьера 30.11 приходится на сегодня. Это однозначно подтверждено: 8 серий, #1 и #2 в один день, MC Май Сирайси и Sissonne, четыре мира, Хиоки в роли генерального режиссёра. Релиз называет шоу «異世界転生ドッキリ». В карточке поле first_published_at ошибочно пишет, что дата релиза не подтверждена. Реальная дата релиза: 20.11.2026.\n\nSpencer Matthews: в TVZoneUK подтверждены 4 декабря, Whisper, семь триатлонов на семи континентах за три недели, Крис Тейлор, брат, погибший на Эвересте, и Антарктида. Выход трейлера около 27–28 ноября подтвердили поиск и сторонние страницы, но сам TVZoneUK трейлер не упоминает. В первоисточнике нет дистанций (2,4 мили, 112 миль, марафон) и августовского анонса. Эти детали остаются непроверенными и требуют ослабить формулировку или убрать их. Точная дата самого TVZoneUK не видна («2 дня назад»), поэтому дата 27.11 опирается на URL Realscreen.\n\nОбложки: у обеих карточек подставлена иллюстрация Fresh Juice, что допустимо.\nФактически подготовлены карточки по рубрикам: {\"scripted\": 1, \"unscripted\": 7, \"doc\": 6, \"digital\": 3, \"branded\": 7, \"short\": 9, \"sport\": 6, \"event\": 3}\nRSS gaps: https://tbivision.com/feed/",
+    "agenda": [],
+    "rubric_counts": {
+      "scripted": 1,
+      "unscripted": 7,
+      "doc": 6,
+      "digital": 3,
+      "branded": 7,
+      "short": 9,
+      "sport": 6,
+      "event": 3
+    },
+    "delivery_note": "Опубликован. Доставка Telegram проверяется отдельно."
+  },
+  "stories": [
+    {
+      "title": "Sonnental",
+      "headline": "Создатели «Тьмы» продюсируют HBO-детектив, где убийства разыгрывают страшные сказки",
+      "cover_word": "Убийства по Struwwelpeter",
+      "dek": "HBO Max назначил на март 2027 шесть серий немецкого триллера Sonnental от Dark Ways.",
+      "what": "HBO Max подтвердил название и месяц выхода немецкого триллера Sonnental: все шесть серий появятся в марте 2027 года. Раньше проект был известен как Struwwelpeter. Сериал придумал Матия Драгоевич, он же главный сценарист; вторым ведущим сценаристом назван Боб Конрад («Клео»), режиссёр — Леннарт Рафф. Продюсирует Dark Ways, студия создателей «Тьмы» Янтье Фризе и Барана бо Одара, они же исполнительные продюсеры. Самостоятельными авторами сериала они не названы. Деньги дали Немецкий кинофонд и Medienboard Berlin-Brandenburg.",
+      "mechanics": "Драматургический ход взят из книги. Struwwelpeter — немецкий сборник жестоких назидательных историй для детей XIX века. В вымышленном городке Sonnental происходит жуткое убийство, затем находят новые тела, и каждое обставлено как мотив из книги. Расследовать приезжает героиня Лизы Викари, которая вернулась в родной город. Детские стишки становятся почерком убийцы и подсказкой для следствия. Точной даты и подробностей производства пока нет. Кто сыграл следователя Троschitz, в первоисточнике не указано.",
+      "why": "Это редкий случай, когда у проекта авторов «Тьмы» нет мистики: расследование строится на готовом, всем знакомом немецким зрителям тексте, а не на вымышленной мифологии.",
+      "country": "Германия",
+      "status": "Дата выхода: март 2027, точный день не назван",
+      "event_key": "hbo-max-sonnental-struwwelpeter-crime-series-march-2027-germany-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Событие не освещалось в журнале: HBO Max подтвердил название и месяц выхода 26–27 ноября, внутри окна мониторинга. Интересно сегодня из-за необычной драматургической основы сюжета. Дата 26 ноября (выход тизера) подтверждена только вторичными изданиями.",
+      "image_url": "https://cdn.c21media.net/wp-content/uploads/2026/11/sonnental.jpg",
+      "image_credit": "HBO Max / Dark Ways (через C21 Media)",
+      "image_page": "https://www.c21media.net/news/hbo-max-sets-march-2027-release-for-sonnental-from-dark-creators-dark-ways/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "C21 Media: HBO Max sets March 2027 release for Sonnental",
+          "url": "https://www.c21media.net/news/hbo-max-sets-march-2027-release-for-sonnental-from-dark-creators-dark-ways/",
+          "primary": true,
+          "evidence": "original German thriller series Sonnental, produced by Dark Ways, the company founded by Dark creators"
+        },
+        {
+          "label": "Hollywood Reporter: тизер Sonnental",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/dark-creators-revisit-eerie-german-forests-sonnental-teaser-1236763983/",
+          "primary": false,
+          "evidence": "inspired by 'Struwwelpeter,' a real and really sinister German children's book"
+        }
+      ],
+      "rubric": "scripted",
+      "direction_only": false,
+      "id": "n261130-01",
+      "issue": "i2026-11-30",
+      "order": 1,
+      "lead": true,
+      "discovered_at": "2026-11-29T21:38:45.772841+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/1aa57d315cf4b07b0a1e.jpg",
+        "source_url": "https://cdn.c21media.net/wp-content/uploads/2026/11/sonnental.jpg",
+        "alt": "Создатели «Тьмы» продюсируют HBO-детектив, где убийства разыгрывают страшные сказки",
+        "credit": "HBO Max / Dark Ways (через C21 Media)",
+        "link": "https://www.c21media.net/news/hbo-max-sets-march-2027-release-for-sonnental-from-dark-creators-dark-ways/",
+        "caption": "HBO Max / Dark Ways (через C21 Media)",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.107946+03:00"
+      }
+    },
+    {
+      "title": "Дикие ягодки",
+      "headline": "«Пятница!» и Wildberries ищут пару по корзине из четырёх товаров",
+      "cover_word": "Любовь по корзине",
+      "dek": "В дейтинг-шоу герой выбирает свидание по товарам, не видя, кто их собрал.",
+      "what": "Телеканал «Пятница!» и маркетплейс Wildberries выпустили дейтинг-шоу «Дикие ягодки». Ведут Регина Тодоренко и Влад Топалов, выпуски выходят по воскресеньям в 23:00. В пресс-материалах анонс датирован 26–27 ноября; точная дата первого эфира в них не названа, а по справочнику vokrug.tv это 22 ноября (подтверждения от канала нет). Формат придумали в Школе продюсирования Николая Картозии, а потом доработали команды канала и маркетплейса. Продюсерская компания не указана.",
+      "mechanics": "В каждом выпуске четыре претендента борются за сердце одного героя. Каждый собирает на Wildberries корзину из четырёх товаров, которая должна показать характер и образ жизни. До выбора все анонимны: лица скрыты «ягодными» аватарками (малина, ежевика, вишня, арбуз). Герой выбирает корзину, не зная, кто за ней стоит, и идёт на свидание-сюрприз. Остальные получают сертификаты на покупки. Площадка оформлена в цветах маркетплейса, место свиданий стилизовано под пункт выдачи заказов. Вокруг шоу собрана кампания с наружной рекламой, диджиталом и BTL; для Wildberries это первое совместное шоу с телеканалом. Известно, что Premier.one добавляет к покупкам ещё задания на смекалку и юмор, но другие источники этого не подтверждают.",
+      "why": "Бренд встроен не в паузу между сценами, а в саму игру: товар заменяет анкету. Для нон-скрипта это рабочий пример интеграции, где правило формата и рекламная механика совпадают.",
+      "country": "Россия",
+      "status": "Идёт в эфире «Пятницы!», новые выпуски по воскресеньям",
+      "event_key": "friday-wildberries-dikie-yagodki-basket-dating-show-russia-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-26",
+      "date_precision": "day",
+      "selected_because": "Событие ещё не освещалось в журнале. Первую публикацию нашли 26 ноября, внутри окна мониторинга. Интересно сегодня как новый брендированный дейтинг-формат с понятным правилом. Дата первого эфира не подтверждена каналом.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://adindex.ru/news/marketing/2026/11/26/351643.phtml",
+      "video_url": "https://dikieyagodki.friday.ru/",
+      "sources": [
+        {
+          "label": "AdIndex: «Пятница!» создала дейтинг-шоу с поиском пары по корзине Wildberries",
+          "url": "https://adindex.ru/news/marketing/2026/11/26/351643.phtml",
+          "primary": true,
+          "evidence": "Участники анонимно собирают корзину из четырёх товаров с маркетплейса"
+        },
+        {
+          "label": "Sostav: «Пятница!» и Wildberries запустили «Дикие ягодки»",
+          "url": "https://www.sostav.ru/publication/pyatnitsa-i-wildberries-zapustili-dejting-shou-dikie-yagodki-88984.html",
+          "primary": false,
+          "evidence": "Серии выходят по воскресеньям в 23:00"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": false,
+      "id": "n261130-02",
+      "issue": "i2026-11-30",
+      "order": 2,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.772929+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-139e45d3cd8536c5b483.svg",
+        "source_url": "",
+        "alt": "«Пятница!» и Wildberries ищут пару по корзине из четырёх товаров",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": {
+        "label": "Видео проекта",
+        "url": "https://dikieyagodki.friday.ru/"
+      },
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108008+03:00"
+      }
+    },
+    {
+      "title": "House of Cars",
+      "headline": "BBC заказал шоу, где шесть команд за три недели перепродают классику",
+      "cover_word": "Три недели, один автомобиль",
+      "dek": "6×60 минут для BBC Two: одинаковый бюджет и один финал в Уэльсе.",
+      "what": "BBC Factual Entertainment и BBC Cymru Wales заказали у South Shore, компании под крылом ITV Studios, соревновательный формат House of Cars (рабочее название) для BBC Two, BBC One Wales и iPlayer. Шесть выпусков по часу. Идея родилась в программе Made in Wales: Factual Entertainment: в январе четыре студии получили по £10 тысяч на разработку, выбрали питч South Shore. Кастинг начнётся скоро, съёмки весной 2027 года, ведущие не названы.",
+      "mechanics": "Шесть команд автолюбителей со всей Британии получают одинаковое задание и одинаковый бюджет на покупку классической машины. Дальше три недели каждая готовит автомобиль к продаже у себя дома. В финале команды встречаются в Уэльсе и едут на отреставрированных машинах по стране, затем в студии объявляют цены продажи, и побеждает команда с лучшим результатом. Редактор BBC Кэл Тёрнер описал серию как полную юмора и дружеского соперничества. Исполнительный продюсер Сэм Грейс.",
+      "why": "Реставрационные шоу обычно следят за одним мастером. Здесь соревнование строится на равных условиях и измеримом итоге, а региональный конкурс на разработку превратился в сетевой заказ.",
+      "country": "Великобритания",
+      "status": "Заказ, кастинг скоро, съёмки весной 2027",
+      "event_key": "bbc-south-shore-house-of-cars-restoration-competition-commission-uk-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Новый заказ, ещё не освещённый в журнале, опубликован 27 ноября внутри окна. Страница BBC Media Centre не найдена, перекрёстные детали взяты из вторичных изданий.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.c21media.net/news/bbc-orders-car-restoration-format-house-of-cars-from-south-shore/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "C21 Media: BBC orders car restoration format House of Cars",
+          "url": "https://www.c21media.net/news/bbc-orders-car-restoration-format-house-of-cars-from-south-shore/",
+          "primary": true,
+          "evidence": "Six teams of car enthusiasts compete to buy, restore and sell pre-loved cars"
+        },
+        {
+          "label": "Nation.Cymru: BBC car restoration show to be filmed in Wales",
+          "url": "https://nation.cymru/news/bbc-car-restoration-show-to-be-filmed-in-wales/",
+          "primary": false,
+          "evidence": "BBC car restoration show to be filmed in Wales"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": false,
+      "id": "n261130-03",
+      "issue": "i2026-11-30",
+      "order": 3,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.774348+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-1f527428bd72f170ae1c.svg",
+        "source_url": "",
+        "alt": "BBC заказал шоу, где шесть команд за три недели перепродают классику",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108079+03:00"
+      }
+    },
+    {
+      "title": "Alle Elsker Rasmus",
+      "headline": "TV2 сменил руководство после шоу, где 149 человек четыре месяца обманывали комика",
+      "cover_word": "Розыгрыш на четыре месяца",
+      "dek": "Датский канал снял шоу Everybody Loves Rasmus и назначил временного директора программ.",
+      "what": "Датский TV2 27 ноября назначил Суне Роланда временным директором программ после скандала вокруг розыгрыша Everybody Loves Rasmus. Роланд приступает во вторник, ранее его предшественница Дорте Тирструп и директор по контенту Улла Порс были уволены. Сериал вышел в октябре, TV2 убрал его со всех платформ, начал внутреннее расследование этики и управления; выводы ждут через несколько недель.",
+      "mechanics": "Формат в духе «Шоу Трумана». Комик Расмус Уоллбридж четыре месяца верил, что Nordisk Film делает его дебютный фильм мечты, а вокруг него 149 человек играли роли. Ведущий Мартин Йоханнес Ларсен вёл шоу. Камеры прятали в зеркалах, чашках и одежде. По данным других изданий, шесть эпизодов выложили сразу, а на следующий день сняли. Министр культуры назвала проект «неприятным психологическим экспериментом»; продюсер Drive Studios признал, что формат «зашёл слишком далеко», и сообщается о манипуляции звуком в одной из финальных сцен (TV2 признала нечестивый монтаж). Известно не всё: итоги расследования пока не опубликованы.",
+      "why": "Редкий случай, когда этические границы розыгрыша стоили каналу двух топ-менеджеров. Для тех, кто делает скрытую камеру и «длинные» обманы, это прямое предупреждение о цене формата.",
+      "country": "Дания",
+      "status": "Шоу снято с платформ, расследование идёт",
+      "event_key": "tv2-denmark-everybody-loves-rasmus-fallout-acting-programme-director-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Скандал с форматом развивается: 27 ноября TV2 назначил нового директора программ. Сам запуск был в октябре и ранее не освещался; сегодня важно из-за последствий для индустрии. Данные о ходе шоу сверены по вторичным изданиям.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.c21media.net/news/denmarks-tv2-names-sune-roland-acting-programme-director-as-format-fallout-continues/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "C21 Media: TV2 names Sune Roland acting programme director",
+          "url": "https://www.c21media.net/news/denmarks-tv2-names-sune-roland-acting-programme-director-as-format-fallout-continues/",
+          "primary": true,
+          "evidence": "TV2 is in a serious situation, with an important task ahead of us to rebuild trust"
+        },
+        {
+          "label": "C21 Media: TV2 pulls prank series after backlash",
+          "url": "https://www.c21media.net/news/denmarks-tv2-pulls-mental-torture-prank-series-everybody-loves-rasmus-after-backlash/",
+          "primary": false,
+          "evidence": "TV2 is embroiled in a reality series scandal"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": false,
+      "id": "n261130-04",
+      "issue": "i2026-11-30",
+      "order": 4,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.774588+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-25b75b8b91d2d10b8bf9.svg",
+        "source_url": "",
+        "alt": "TV2 сменил руководство после шоу, где 149 человек четыре месяца обманывали комика",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108128+03:00"
+      }
+    },
+    {
+      "title": "ひみつのスピ会",
+      "headline": "ABEMA запускает 12 выпусков разговоров о «личной духовности» без споров и навязывания",
+      "cover_word": "Разговор без споров",
+      "dek": "Первый эфир 3 декабря: Маэда Ацуко, Аллен-сама и Маюрика ведут ток-шоу по четвергам.",
+      "what": "ABEMA 27 ноября объявила новое ток-шоу «ひみつのスピ会» из 12 выпусков, старт 3 декабря в 21:00, затем по четвергам. Ведут Маэда Ацуко, Аллен-сама и дуэт Маюрика. Гости первого выпуска: Ямасато Рётаро, Андо Мики и Нисияма Маки, «ясновидящий комик» Сэкуэнс Хаятомо разбирает их истории. В рассказе Андо упомянута «встреча» с покойным отцом перед матчем.",
+      "mechanics": "Главное правило: говорить о «май-спи», то есть о личных духовных историях, которые неловко обсуждать вслух, в пространстве, где ничего не навязывают и ничего не отрицают. Во второй половине Маэда идёт к гадателю Токио Кэйко, специалисту по санмэйгаку; для неё это первое появление на ТВ. Подробности студии и игровых заданий в релизе не раскрыты.",
+      "why": "Тема, обычно отданная скептикам или шарлатанам, превращена в безоценочный формат. Интересно, как платформа удерживает тон без спора.",
+      "country": "Япония",
+      "status": "Анонс, старт 3 декабря 2026",
+      "event_key": "abema-himitsu-no-supikai-talk-variety-announcement-japan-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Новый анонс внутри окна. Узкопрофильный сюжет для выпуска по нон-скрипту.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000004320.000064643.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "PR TIMES (ABEMA): 『ひみつのスピ会』12月3日放送決定",
+          "url": "https://prtimes.jp/main/html/rd/p/000004320.000064643.html",
+          "primary": true,
+          "evidence": "押し付けない・否定もしない空間で語り合うトークバラエティ"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": true,
+      "id": "n261130-05",
+      "issue": "i2026-11-30",
+      "order": 5,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.775167+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-78de34396ef3422db8ff.svg",
+        "source_url": "",
+        "alt": "ABEMA запускает 12 выпусков разговоров о «личной духовности» без споров и навязывания",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108171+03:00"
+      }
+    },
+    {
+      "title": "Expediente Linares",
+      "headline": "HBO Max выложила «Дело Линарес»: два эпизода о призраках дворца из архива и постановок",
+      "cover_word": "Призраки дворца Линарес",
+      "dek": "Документальная серия из двух частей вышла целиком 27 ноября.",
+      "what": "HBO Max España 27 ноября открыла полностью документальный сериал «Expediente Linares» из двух эпизодов. Сценарист и режиссёр — Исраэль дель Санто («El palmar de Troya», «Lola»). Продюсер — 100 Balas. Сериал разбирает предполагаемые полтергейст-явления в мадридском Паласио-де-Линарес в начале 1990-х.",
+      "mechanics": "События восстановлены из архивных съёмок, постановочных реконструкций и свидетельств. Пресс-релиз называет реконструкции «cuidadas ficciones de extraordinario nivel». Свидетельствуют журналисты и писатели, популяризаторы истории и исследователи парапсихологии. Что именно показывает архив, а что реконструировано, в релизе не расписано.",
+      "why": "Сюжет без прямых доказательств решён как смесь архива и ровных постановок: зрителю самому приходится отделять хронику от реконструкции.",
+      "country": "Испания",
+      "status": "Вышел целиком 27 ноября 2026",
+      "event_key": "hbo-max-expediente-linares-poltergeist-documentary-spain-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Выход 27 ноября внутри окна, ранее не освещался. Пример смешанной формы (архив плюс реконструкции) в испаноязычном доке.",
+      "image_url": "https://frontend-assets.clipsource.com/hbo-60def166a1502/thelinaresfiles-art-main-key-art-s1-m5-16x9-es-es-stream-now_6b05ad19b849f_thumbnail.jpg",
+      "image_credit": "HBO Max España / 100 Balas",
+      "image_page": "https://press-spain.max.com/post/expediente-linares-ya-esta-disponible-al-completo-en-hbo-max",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "HBO Max España: Expediente Linares ya está disponible al completo",
+          "url": "https://press-spain.max.com/post/expediente-linares-ya-esta-disponible-al-completo-en-hbo-max",
+          "primary": true,
+          "evidence": "cuidadas ficciones de extraordinario nivel"
+        },
+        {
+          "label": "Que.es: Expediente Linares ya disponible",
+          "url": "https://www.que.es/2026/11/27/expediente-linares-hbo-max-completa/",
+          "primary": false,
+          "evidence": "Expediente Linares ya está disponible al completo en HBO Max"
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": true,
+      "id": "n261130-06",
+      "issue": "i2026-11-30",
+      "order": 6,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.775707+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/fa1ca5141f5f8be3fdee.jpg",
+        "source_url": "https://frontend-assets.clipsource.com/hbo-60def166a1502/thelinaresfiles-art-main-key-art-s1-m5-16x9-es-es-stream-now_6b05ad19b849f_thumbnail.jpg",
+        "alt": "HBO Max выложила «Дело Линарес»: два эпизода о призраках дворца из архива и постановок",
+        "credit": "HBO Max España / 100 Balas",
+        "link": "https://press-spain.max.com/post/expediente-linares-ya-esta-disponible-al-completo-en-hbo-max",
+        "caption": "HBO Max España / 100 Balas",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108220+03:00"
+      }
+    },
+    {
+      "title": "Tyson Fury",
+      "headline": "Netflix вырезал из дока о Тайсоне Фьюри слова жены о шизофрении за сутки до выхода",
+      "cover_word": "Правка за сутки",
+      "dek": "Фильм Netflix правят после трейлера: жена боксёра отказалась от своих слов.",
+      "what": "Netflix накануне выхода документального фильма «Tyson Fury» убирает из него упоминания шизофрении. Фильм вышел 27 ноября. В нём Пэрис Фьюри называла мужа «мягким шизофреником» и связывала это с врачами после победы над Кличко в 2015 году. Netflix объяснил правку новой информацией от семьи об официальном диагнозе. Пэрис Фьюри заявила, что Тайсон этого состояния не имеет и диагноза не получал. Бой Фьюри и Джошуа назначен на 11 декабря в Кардиффе.",
+      "mechanics": "Документальный фильм правят по уточнению героев ещё до выхода, когда анонс уже разошёлся. Netflix говорит, что работал с семьёй над обновлением до запуска. Кто перемонтировал и вышла ли в первые часы старая версия, в источнике не сказано. Режиссёр и продюсер по сводке поиска — Люси Уилкокс и Optomen, на открытой странице это не подтверждено.",
+      "why": "Публичный пример того, как уточнение героев о здоровье меняет смонтированный фильм до выхода и бьёт по рекламному трейлеру.",
+      "country": "Великобритания",
+      "status": "Фильм вышел 27 ноября в обновлённой версии",
+      "event_key": "netflix-tyson-fury-doc-schizophrenia-scene-edit-uk-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-26",
+      "date_precision": "day",
+      "selected_because": "В журнале от 24 ноября была другая история об этом фильме (27 часов разговоров). Это новое развитие 26–27 ноября. Открыт один источник (sportbible), Variety и Deadline закрыты.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.sportbible.com/boxing/netflix-to-remove-scene-in-tyson-fury-documentary-paris-fury-statement-910549-20261126",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "SPORTbible: Netflix to remove scene in Tyson Fury documentary",
+          "url": "https://www.sportbible.com/boxing/netflix-to-remove-scene-in-tyson-fury-documentary-paris-fury-statement-910549-20261126",
+          "primary": true,
+          "evidence": "new information shared by the family relating to Tyson's official mental health diagnosis"
+        },
+        {
+          "label": "Variety: Tyson Fury Schizophrenia Scene Removed (не открыт)",
+          "url": "https://variety.com/2026/film/global/tyson-fury-schizophrenia-scene-removed-from-netflix-doc-1236959492/",
+          "primary": false,
+          "evidence": "Tyson Fury Schizophrenia Scene Removed From Netflix Doc"
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": false,
+      "id": "n261130-07",
+      "issue": "i2026-11-30",
+      "order": 7,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.775761+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-f9426c4d9258185b33e5.svg",
+        "source_url": "",
+        "alt": "Netflix вырезал из дока о Тайсоне Фьюри слова жены о шизофрении за сутки до выхода",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108270+03:00"
+      }
+    },
+    {
+      "title": "Baghera Jones",
+      "headline": "France Télévisions покажет YouTube-экспедицию Баргеры Джонс за €650 тысяч с края Арктики",
+      "cover_word": "Арктика за €650 тысяч",
+      "dek": "90-минутный док готовят для телеканала и каналов героини; бюджет заранее собрали партнёры.",
+      "what": "France Télévisions объявила о показе документального фильма об арктической экспедиции блогера Баргеры Джонс. Фильм идёт 90 минут и находится в постпродакшене. Производит Abel Prod. Бюджет — более €650 тысяч; продюсер Мартен Деказ назвал его очень дорогим для проекта только на YouTube. Деньги собрали заранее телеканалы, рекламодатели и фонды, включая TV Monaco и BNP Paribas. Среди партнёров ЮНЕСКО, CNRS и Mécanique France. Экспедиция прошла примерно в 300 км севернее полярного круга. Дата выхода не объявлена.",
+      "mechanics": "Фильм задуман как совместный: эфир на France Télévisions плюс собственные каналы героини. Предпродажа партнёрам позволила снять то, что не окупает один YouTube. Как снимали и каким составом, в источнике не описано.",
+      "why": "Блогер с аудиторией выходит на публичный телеканал, а финансирует это связка брендов, фондов и научных партнёров.",
+      "country": "Франция",
+      "status": "Постпродакшен, дата не объявлена",
+      "event_key": "francetv-abel-prod-baghera-jones-arctic-documentary-france-2026-11-13",
+      "date_iso": "2026-11-13",
+      "first_published_at": "2026-11-13",
+      "date_precision": "day",
+      "selected_because": "Найдено поздно: публикация AlloCiné от 13 ноября, до окна мониторинга. Не освещалось в журнале. Интересно как пример предпродажи YouTube-проекта телеканалу и брендам.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000232204.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "AlloCiné: Baghera Jones débarque sur France Télévisions",
+          "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000232204.html",
+          "primary": true,
+          "evidence": "très chère pour un projet YouTube only"
+        }
+      ],
+      "rubric": "digital",
+      "direction_only": false,
+      "id": "n261130-08",
+      "issue": "i2026-11-30",
+      "order": 8,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776055+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-365c12945ad7112d103c.svg",
+        "source_url": "",
+        "alt": "France Télévisions покажет YouTube-экспедицию Баргеры Джонс за €650 тысяч с края Арктики",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108313+03:00"
+      }
+    },
+    {
+      "title": "Différents et alors ?",
+      "headline": "France 2 соединила документальный фильм о людях с инвалидностью со студийными паузами",
+      "cover_word": "Док со студийными паузами",
+      "dek": "1 декабря вечер ведёт Леа Саламе: фильм идёт блоками, студия отвечает на свидетельства.",
+      "what": "France 2 1 декабря с 21:05 покажет новый формат «Différents et alors ?», где документальный фильм-погружение чередуется со студией. Ведёт Леа Саламе. Фильм строится на свидетельствах людей с инвалидностью, студия реагирует на них и сравнивает мнения. Среди героев Филипп Круазон и Эмманюэль Лабори, в студии Гильбер Монтанье и Гийом де Тонкедек. Продюсерская компания в источнике не названа. Пост вышел 9 ноября.",
+      "mechanics": "Вечер строится как один документальный блок с паузами: после порции свидетельств ведущая и гости обсуждают увиденное, а не после титров.",
+      "why": "Редкая для ТВ схема: документальная ткань и обсуждение перемежаются в одном эфире.",
+      "country": "Франция",
+      "status": "Эфир 1 декабря 2026 на France 2",
+      "event_key": "france2-differents-et-alors-immersion-studio-format-france-2026-12-01",
+      "date_iso": "2026-11-09",
+      "first_published_at": "2026-11-09",
+      "date_precision": "day",
+      "selected_because": "Найдено поздно, пост от 9 ноября. Не освещалось. Актуально как эфир через два дня. Источник — блог ТВ-новостей, не пресс-релиз France Télévisions.",
+      "image_url": "https://image.over-blog.com/J6oeTfXNUQxhbnUKMlQH7OKj93k=/filters:no_upscale()/image%2F0953084%2F20261109%2Fob_463119_diffc389rents-et-alors-3f.jpg",
+      "image_credit": "France Télévisions (через LeBlogTVNews)",
+      "image_page": "https://www.leblogtvnews.com/2026/11/differents-et-alors-documentaire-en-immersion-et-plateau-avec-de-nombreux-invites-le-1er-decembre-sur-france-2.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "LeBlogTVNews: Différents et alors ?",
+          "url": "https://www.leblogtvnews.com/2026/11/differents-et-alors-documentaire-en-immersion-et-plateau-avec-de-nombreux-invites-le-1er-decembre-sur-france-2.html",
+          "primary": true,
+          "evidence": "un format inédit mêlant documentaire en immersion et plateau"
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": true,
+      "id": "n261130-09",
+      "issue": "i2026-11-30",
+      "order": 9,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776253+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/e648bcc528cdd223b5e4.jpg",
+        "source_url": "https://image.over-blog.com/J6oeTfXNUQxhbnUKMlQH7OKj93k=/filters:no_upscale()/image%2F0953084%2F20261109%2Fob_463119_diffc389rents-et-alors-3f.jpg",
+        "alt": "France 2 соединила документальный фильм о людях с инвалидностью со студийными паузами",
+        "credit": "France Télévisions (через LeBlogTVNews)",
+        "link": "https://www.leblogtvnews.com/2026/11/differents-et-alors-documentaire-en-immersion-et-plateau-avec-de-nombreux-invites-le-1er-decembre-sur-france-2.html",
+        "caption": "France Télévisions (через LeBlogTVNews)",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108360+03:00"
+      }
+    },
+    {
+      "title": "Full Box Inc.",
+      "headline": "Клик из Fortnite собрал девять своих компаний в холдинг Full Box Inc.",
+      "cover_word": "Креатор как холдинг",
+      "dek": "Стример с 26 млн подписчиков объединил девять бизнесов под одной крышей; половина выручки идёт от брендов.",
+      "what": "Digiday 27 ноября описал Full Box Inc., холдинг профессионального игрока в Fortnite Коди «Клика» Конрода. Компания заработала в начале октября 2026 года, Конрод в ней главный по креативу, генеральный директор агент Даррен Гловер. Холдинг не создаёт новые направления, а объединяет девять уже существующих бизнесов Клика.",
+      "mechanics": "Структура из трёх блоков. Операционные компании: Clix Gaming, Clix Creative и бренд одежды Dr3amin. Full Box Ventures: Reach Clipping, приложение Real Sports, фильтры для воды Rorra, коллекционные TapCaps для ПК-геймеров и XSET. Социальный блок: фонд Dr3amin Access Fund, который выдаёт детям игровое оборудование, в прошлом году более чем на $250 тысяч. Примерно половину выручки дают бренд-партнёрства, остальное реклама на Twitch и YouTube, собственные роялти и программа Fortnite Support-A-Creator, где автор получает 5% покупок по своему коду. Конкретных цифр выручки компания не раскрыла. Гловер говорит, что бизнес прибыльный и без бренд-денег, а такие деньги рассматривает как вложение в будущие партнёрства. Раньше Конрод вёл дело через одну Clix Gaming.",
+      "why": "Креатор оформляет себя как медиакомпанию с вертикалями и фондом. Для тех, кто продаёт интеграции и считает экономику авторов, это пример, как строят устойчивость без привязки к рекламе.",
+      "country": "США",
+      "status": "Холдинг работает с начала октября 2026, публично описан 27 ноября",
+      "event_key": "full-box-inc-clix-creator-holding-company-digiday-us-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале, публикация Digiday внутри окна мониторинга. Сам запуск был в начале октября, поэтому это первое подробное описание структуры, а не новый запуск.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://digiday.com/media/the-gaming-creator-with-more-than-26-million-followers-just-launched-his-own-holding-company/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Digiday: The gaming creator with more than 26 million followers just launched his own holding company",
+          "url": "https://digiday.com/media/the-gaming-creator-with-more-than-26-million-followers-just-launched-his-own-holding-company/",
+          "primary": true,
+          "evidence": "adding an umbrella over [the] top of everything"
+        }
+      ],
+      "rubric": "digital",
+      "direction_only": false,
+      "id": "n261130-10",
+      "issue": "i2026-11-30",
+      "order": 10,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776478+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-ff0cf1a903bbdf392311.svg",
+        "source_url": "",
+        "alt": "Клик из Fortnite собрал девять своих компаний в холдинг Full Box Inc.",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108405+03:00"
+      }
+    },
+    {
+      "title": "Mir Supreme",
+      "headline": "Медвежонка «Мира» снимали куклой на тростях и доводили нейросетями",
+      "cover_word": "Кукла плюс нейросеть",
+      "dek": "Платёжная система продолжила рекламу с медвежонком: четыре кукловода на площадке, ИИ только для эмоций.",
+      "what": "Платёжная система «Мир» выпустила продолжение кампании с медвежонком, держателем карты Mir Supreme. Перед зимними праздниками герой спасает ситуацию: проходит сквозь огонь, краба и строгого официанта. Ролик идёт 30 секунд, линия про кешбэк появляется только в конце. Креатив сделало агентство Arena группы АДВ (креативный директор Александр Неруш), съёмки вёл продакшн Spot, режиссёр Тигран Бежанов. Графику и ИИ-часть делала студия «Врубель».",
+      "mechanics": "Медвежонок физическая тростевая кукла, на площадке её водили четыре человека, и синхронизировать движения было трудно. Поэтому в части сцен команда генерировала десятки вариантов эмоций и движений, сохраняя игрушечный облик. Сложные эпизоды дополнили 3D-анимацией, а нейросети соединили с классическим 3D-трекингом и композитингом. Использовали Seedance и Kling для видео, Ideogram для статичных кадров и кастомные маски; ИИ также обновил вход в ресторан и добавил людей за окнами. Что снято вживую, а что сгенерировано, в разбор не расписано по секундам.",
+      "why": "Редкий разбор, где ИИ не заменяет съёмку, а чинит слабое место куклы. Для рекламных продакшнов это рабочая схема гибрида.",
+      "country": "Россия",
+      "status": "Кампания запущена, разбор опубликован 27 ноября 2026",
+      "event_key": "mir-supreme-bear-puppet-ai-hybrid-sequel-russia-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале, публикация внутри окна. Интересно сегодня как свежий пример гибридного производства с живой куклой. Страница заказчика не открывалась, это отраслевое издание.",
+      "image_url": "https://cdn.sostav.ru/images/news/2026/11/27/nxl5ijux.jpg",
+      "image_credit": "Sostav / НСПК «Мир»",
+      "image_page": "https://www.sostav.ru/publication/mir-supreme-prodolzhaet-istoriyu-medvezhonka-88976.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Sostav: Mir Supreme продолжает историю медвежонка",
+          "url": "https://www.sostav.ru/publication/mir-supreme-prodolzhaet-istoriyu-medvezhonka-88976.html",
+          "primary": true,
+          "evidence": "Кукольная анимация, генеративный ИИ и съемки помогли создать продолжение рекламной истории"
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": false,
+      "id": "n261130-11",
+      "issue": "i2026-11-30",
+      "order": 11,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776877+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/fce9fde5cd08f1e3901a.jpg",
+        "source_url": "https://cdn.sostav.ru/images/news/2026/11/27/nxl5ijux.jpg",
+        "alt": "Медвежонка «Мира» снимали куклой на тростях и доводили нейросетями",
+        "credit": "Sostav / НСПК «Мир»",
+        "link": "https://www.sostav.ru/publication/mir-supreme-prodolzhaet-istoriyu-medvezhonka-88976.html",
+        "caption": "Sostav / НСПК «Мир»",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108451+03:00"
+      }
+    },
+    {
+      "title": "O2 × Backstreet Boys",
+      "headline": "O2 отправил Backstreet Boys в космос и спрятал анонс тура в перемотанной кассете",
+      "cover_word": "Кассета с космосом",
+      "dek": "Блогерам разослали космические кейсы с кассетами; концерты на The O2 в июне 2027.",
+      "what": "Британский оператор O2 запустил кампанию, где Backstreet Boys в скафандрах улетают за пределы Земли, чтобы снова выступить в Лондоне. Ролик идёт 60 секунд, в нём все пятеро участников, визуал отсылает к альбому Millennium и эстетике конца 1990-х. Кампания приурочена к 20-летию арены The O2 в 2027 году, купол сравнивают с космическим кораблём. Концерты назначены на 8, 9, 11 и 12 июня 2027 года (серия Into The Millennium — Homecoming: Live in London).",
+      "mechanics": "Блогерам отправили наборы в форме космических кейсов с кассетами. Кассету нужно перемотать карандашом, после чего звучит фрагмент песни «Everybody» и сообщение о возвращении группы. Параллельно реклама продаёт программу лояльности O2 Priority: с 1 декабря клиенты O2 и Virgin Media смогут купить билеты за 72 часа до общей продажи. Агентство и режиссёр в источнике не названы, ссылки на ролик нет.",
+      "why": "Рекламный ролик одновременно работает как анонс тура и как продажа билетов через подписку оператора. Физический набор для блогеров превращает ностальгию в игру.",
+      "country": "Великобритания",
+      "status": "Кампания запущена, продажа билетов для клиентов с 1 декабря 2026",
+      "event_key": "o2-backstreet-boys-space-cassette-priority-tickets-uk-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Не освещалось, публикация внутри окна. Интересно сегодня из-за связки ностальгической механики и закрытой предпродажи, которая стартует 1 декабря. Открыт только русскоязычный пересказ, первоисточник на английском не найден.",
+      "image_url": "https://www.vccp.com/uk/wp-content/uploads/2026/11/o2-backstreet-boys-giveaway-prizes-1024x540.png",
+      "image_credit": "O2 / VCCP. Официальное изображение набора с кассетой.",
+      "image_page": "https://www.vccp.com/uk/work/o2/backstreets-back-to-celebrate-the-o2s-20th-birthday",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Sostav: Британский оператор O2 отправил Backstreet Boys в космос",
+          "url": "https://www.sostav.ru/publication/britanskij-operator-o2-otpravil-backstreet-boys-v-kosmos-88993.html",
+          "primary": true,
+          "evidence": "Бренд объединил в рекламной кампании ностальгию по 1990-м и космическую эстетику"
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": false,
+      "id": "n261130-12",
+      "issue": "i2026-11-30",
+      "order": 12,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776930+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/fd319271404cd7343101.png",
+        "source_url": "https://www.vccp.com/uk/wp-content/uploads/2026/11/o2-backstreet-boys-giveaway-prizes-1024x540.png",
+        "alt": "O2 отправил Backstreet Boys в космос и спрятал анонс тура в перемотанной кассете",
+        "credit": "O2 / VCCP. Официальное изображение набора с кассетой.",
+        "link": "https://www.vccp.com/uk/work/o2/backstreets-back-to-celebrate-the-o2s-20th-birthday",
+        "caption": "O2 / VCCP. Официальное изображение набора с кассетой.",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108494+03:00"
+      }
+    },
+    {
+      "title": "ТВ-3 × Делимобиль",
+      "headline": "ТВ-3 превратил брендированные каршеринг-авто в игру: 650 тысяч км за две недели",
+      "cover_word": "Гонка на каршеринге",
+      "dek": "Приз получал тот, кто проехал больше на машинах с рекламой сериала «Возвращенец».",
+      "what": "Телеканал ТВ-3 и каршеринг «Делимобиль» вели с 9 по 22 ноября кампанию к премьере сериала «Возвращенец». Брендированные автомобили ездили по Москве, а наружная реклама стала игрой: побеждал тот, кто проехал больше километров. Целевая аудитория мужчины 25–44 лет, которых трудно достать обычной рекламой. Итоги опубликованы 27 ноября.",
+      "mechanics": "В приложении «Делимобиля» 9 ноября появилась гео-метка «Везем к призам от ТВ-3». Она вела на лендинг с лидербордом в реальном времени, личным прогрессом и призовым фондом. Пробег брендированных машин считал сервис Finder по идентификатору авто. Заявок и чеков не требовалось: нужно было забронировать такую машину и ездить. Участников возвращали пуш-уведомлениями. Итоги: более 650 тысяч км, 82% участников мужчины 25–44, в среднем больше четырёх броней на пользователя, около 150 тысяч посетителей лендинга, пуши получил миллион москвичей. Пятёрка лидеров проехала свыше 22 тысяч км.",
+      "why": "Наружная реклама превращена в игровую механику, где расстояние измеряется само, без регистрации. Известны цифры результатов от самой команды проекта, независимой проверки нет.",
+      "country": "Россия",
+      "status": "Акция завершена 22 ноября, итоги опубликованы 27 ноября 2026",
+      "event_key": "tv3-delimobil-vozvrashchenets-mileage-game-russia-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Сама акция шла с 9 по 22 ноября; в окне опубликованы итоги с цифрами. Первое сообщение об акции раньше не нашли.",
+      "image_url": "https://cdn.sostav.ru/images/news/2026/11/27/fue6rxeb.jpg",
+      "image_credit": "Sostav / ТВ-3 / Делимобиль",
+      "image_page": "https://www.sostav.ru/publication/okhota-za-kilometrami-ot-telekanala-tv-3-i-delimobil-88950.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Sostav: Охота за километрами от телеканала ТВ-3 и «Делимобиль»",
+          "url": "https://www.sostav.ru/publication/okhota-za-kilometrami-ot-telekanala-tv-3-i-delimobil-88950.html",
+          "primary": true,
+          "evidence": "Как превратить наружную рекламу в азартную гонку и вовлечь мужскую аудиторию"
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": false,
+      "id": "n261130-13",
+      "issue": "i2026-11-30",
+      "order": 13,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.776982+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/aa4f001c29f25dd96486.jpg",
+        "source_url": "https://cdn.sostav.ru/images/news/2026/11/27/fue6rxeb.jpg",
+        "alt": "ТВ-3 превратил брендированные каршеринг-авто в игру: 650 тысяч км за две недели",
+        "credit": "Sostav / ТВ-3 / Делимобиль",
+        "link": "https://www.sostav.ru/publication/okhota-za-kilometrami-ot-telekanala-tv-3-i-delimobil-88950.html",
+        "caption": "Sostav / ТВ-3 / Делимобиль",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108538+03:00"
+      }
+    },
+    {
+      "title": "MakeMyTrip: колам",
+      "headline": "MakeMyTrip нарисовала рисовой мукой на порогах Тамилнада отпускные мечты",
+      "cover_word": "Колам вместо баннера",
+      "dek": "Мастерицы рисовали у входов домов хаммок, сёрфера и Тадж-Махал в рамках распродажи.",
+      "what": "Туристический сервис MakeMyTrip продвигает вторую «Travel Ka Muhurat Sale», которая стартовала 14 ноября 2026, через традиционные колам. Это узоры рисовой мукой у входа в дом по сетке из точек. Активация прошла по Тамилнаду; конкретные города не названы. Идею придумало агентство Talented, продюсировала Kadhai Films, режиссёр снимал документально самих женщин, чьи пороги украсили.",
+      "mechanics": "Команды мастериц рисовали колам с туристическими сюжетами: женщина в гамаке, сёрфер, Тадж-Махал, Сиднейская опера, Статуя Свободы. Печатная реклама предлагала зрителям нарисовать собственные колам с подписью «You've seen our kolams. Now it's your turn!». В сезон распродажи входили более 30 тысяч внутренних и 3,5 тысячи зарубежных объектов размещения, 35 авиакомпаний и восемь банков (данные на 11 ноября). Размер скидок в материале не указан, ссылки на видео нет.",
+      "why": "Праздничный ритуал превращён в рекламный носитель без экрана. Бренд говорит с региональной аудиторией её языком, а не переводом общенационального ролика.",
+      "country": "Индия",
+      "status": "Кампания идёт, публикация 27 ноября 2026",
+      "event_key": "makemytrip-talented-kolam-travel-wishlist-tamil-nadu-india-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось, публикация внутри окна. Нужен местный источник из индийской зоны. Страница бренда не открывалась.",
+      "image_url": "https://www.campaignindia.in/media/mediafields/ArticleImage/41smrm4wsfbgx03yhjjspx1ynx/ad4f28cb.png",
+      "image_credit": "Campaign India / MakeMyTrip",
+      "image_page": "https://www.campaignindia.in/article/makemytrip-transforms-traditional-kolams-into-travel-wishlists/4m0efy15dmyjx4bkh3rhqm60n8",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Campaign India: MakeMyTrip transforms traditional kolams into travel wishlists",
+          "url": "https://www.campaignindia.in/article/makemytrip-transforms-traditional-kolams-into-travel-wishlists/4m0efy15dmyjx4bkh3rhqm60n8",
+          "primary": true,
+          "evidence": "Doorstep kolam art across Tamil Nadu links festive rituals to holiday travel offers"
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": false,
+      "id": "n261130-14",
+      "issue": "i2026-11-30",
+      "order": 14,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777029+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/dc12dbbec8a8ddd53883.png",
+        "source_url": "https://www.campaignindia.in/media/mediafields/ArticleImage/41smrm4wsfbgx03yhjjspx1ynx/ad4f28cb.png",
+        "alt": "MakeMyTrip нарисовала рисовой мукой на порогах Тамилнада отпускные мечты",
+        "credit": "Campaign India / MakeMyTrip",
+        "link": "https://www.campaignindia.in/article/makemytrip-transforms-traditional-kolams-into-travel-wishlists/4m0efy15dmyjx4bkh3rhqm60n8",
+        "caption": "Campaign India / MakeMyTrip",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108601+03:00"
+      }
+    },
+    {
+      "title": "Capella #SincereIndulgence",
+      "headline": "Капелла сняла первый фильм, где кисть художника повторяет путь какао-боба",
+      "cover_word": "Шоколад как живопись",
+      "dek": "Milky Mist показал первый бренд-фильм Capella: холст и шоколад в одном ритме.",
+      "what": "Индийский бренд тёмного шоколада Capella (Milky Mist) выпустил первый бренд-фильм #SincereIndulgence. Идея агентства PivotRoots (Havas): сравнить творчество художника с тем, как община традиционно делает шоколад, и показать мастерство вместо горечи продукта. Опубликовано 26 ноября 2026. Режиссёр в источнике не назван.",
+      "mechanics": "Художник пишет картину перед знатоками на закрытом ретрите, затем действие уходит в мистический лес, где община собирает какао-плоды и делает шоколад. Движения кисти повторяют вскрытие плодов и перемалывание бобов над огнём. Финал соединяет два процесса: шоколад течёт в форму, краска ложится на холст. Авторы формулируют задачу как уход от привычной для категории рекламы тёмного шоколада. Видео мы не смотрели, описание взято из текста издания.",
+      "why": "Рекламу категории, где обычно играют на горечи и «взрослости», строят на параллельном монтаже двух ремёсел.",
+      "country": "Индия",
+      "status": "Фильм опубликован 26 ноября 2026",
+      "event_key": "milky-mist-capella-pivotroots-sincere-indulgence-brand-film-india-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-26",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Материал за день до начала окна мониторинга; сохранена настоящая дата. Актуально как свежий бренд-фильм с ясным приёмом.",
+      "image_url": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/afaqs/media/media_files/2026/11/26/capella-2026-11-26-12-08-43.jpg",
+      "image_credit": "afaqs / Milky Mist Capella",
+      "image_page": "https://www.afaqs.com/news/advertising/milky-mists-capella-challenges-the-dark-chocolate-advertising-playbook-12842457",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "afaqs: Milky Mist's Capella challenges the dark chocolate advertising playbook",
+          "url": "https://www.afaqs.com/news/advertising/milky-mists-capella-challenges-the-dark-chocolate-advertising-playbook-12842457",
+          "primary": true,
+          "evidence": "A sensory and indulgent film for an indulgent category."
+        },
+        {
+          "label": "Campaign India: Capella launches first brand film",
+          "url": "https://www.campaignindia.in/article/capella-launches-first-brand-film-with-pivotroots-sincereindulgence-campaign/4zctce29xrrmfwg92nev44pjdv",
+          "primary": false,
+          "evidence": "A premium chocolate brand uses visual storytelling to showcase its cocoa sourcing and craftsmanship."
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": false,
+      "id": "n261130-15",
+      "issue": "i2026-11-30",
+      "order": 15,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777105+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/0de246a1c9a7d8185630.webp",
+        "source_url": "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/afaqs/media/media_files/2026/11/26/capella-2026-11-26-12-08-43.jpg",
+        "alt": "Капелла сняла первый фильм, где кисть художника повторяет путь какао-боба",
+        "credit": "afaqs / Milky Mist Capella",
+        "link": "https://www.afaqs.com/news/advertising/milky-mists-capella-challenges-the-dark-chocolate-advertising-playbook-12842457",
+        "caption": "afaqs / Milky Mist Capella",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108865+03:00"
+      }
+    },
+    {
+      "title": "NRMA Keys",
+      "headline": "Жюстин Курзель снял для NRMA ролик о потере ключей как о потере нормальной жизни",
+      "cover_word": "Нормальное значит всё",
+      "dek": "Австралийский страховщик запустил платформу «Normal means nothing until it means everything».",
+      "what": "Страховщик NRMA Insurance запустил бренд-кампанию на платформе «A Help Company» с главным фильмом «Keys». Идея: обычные моменты обретают смысл, когда их внезапно теряешь, а помощь шире ремонта и выплат. Режиссёр Жюстин Курзель (Revolver), креатив Accenture Song (директор Дэмиен Стэплтон), монтаж ARC Edit, оператор Сэм Чиплин, художница Элис Бабидж. Новые ролики появятся в ближайшие месяцы. Опубликовано 26 ноября 2026.",
+      "mechanics": "Кампания идёт на ТВ, наружке, в цифре и печати; закупает медиа Initiative. Сюжет «Keys» строится на предмете, который связан с повседневностью. Сюжет ролика подробно в тексте не пересказан, видео мы не смотрели.",
+      "why": "Страховая реклама поручена режиссёру полнометражного кино, и вся кампания строится как серия, а не одноразовый ролик.",
+      "country": "Австралия",
+      "status": "Кампания запущена 26 ноября 2026, продолжение в ближайшие месяцы",
+      "event_key": "nrma-insurance-accenture-song-keys-kurzel-campaign-australia-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-26",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Материал за день до начала окна, дата сохранена. Для рубрики это пример бренд-платформы с кинорежиссёром.",
+      "image_url": "https://campaignbrief.com/wp-content/uploads/2026/11/nrma_insurance_keys.jpg",
+      "image_credit": "Campaign Brief / NRMA Insurance / Accenture Song",
+      "image_page": "https://campaignbrief.com/nrma-insurance-celebrates-the-extraordinary-value-of-normal-in-new-work-via-accenture-song/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Campaign Brief: NRMA Insurance celebrates the extraordinary value of normal",
+          "url": "https://campaignbrief.com/nrma-insurance-celebrates-the-extraordinary-value-of-normal-in-new-work-via-accenture-song/",
+          "primary": true,
+          "evidence": "Normal means nothing until it means everything."
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": true,
+      "id": "n261130-16",
+      "issue": "i2026-11-30",
+      "order": 16,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777153+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/22bdab27876c3fe922bd.jpg",
+        "source_url": "https://campaignbrief.com/wp-content/uploads/2026/11/nrma_insurance_keys.jpg",
+        "alt": "Жюстин Курзель снял для NRMA ролик о потере ключей как о потере нормальной жизни",
+        "credit": "Campaign Brief / NRMA Insurance / Accenture Song",
+        "link": "https://campaignbrief.com/nrma-insurance-celebrates-the-extraordinary-value-of-normal-in-new-work-via-accenture-song/",
+        "caption": "Campaign Brief / NRMA Insurance / Accenture Song",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108921+03:00"
+      }
+    },
+    {
+      "title": "Solzão × Московский зоопарк",
+      "headline": "Solzão взял под опеку четырёх тамаринов и вывел их на упаковку геля",
+      "cover_word": "Приматы на полках",
+      "dek": "Новый гель Banana Cabana продвигают львиными тамаринами из Московского зоопарка.",
+      "what": "Бренд Solzão запустил гель для душа Banana Cabana с банановым ароматом и стал официальным опекуном четырёх золотых львиных тамаринов Московского зоопарка (Роза, Гоша, Мимоза, Пекан). Публикация 28 ноября 2026. Вид находится под угрозой исчезновения.",
+      "mechanics": "Тамаринов выводят на постеры, экраны касс и торговое оборудование в тысячах магазинов. Знак «не тестируется на животных» на упаковке выполнен в форме обезьяньей мордочки. Бренд заявляет, что более 94% состава натурального происхождения; проверить это мы не могли. Видео и агентство в материале не названы.",
+      "why": "Этическая претензия на упаковке превращена в узнаваемых героев и опеку над реальными животными.",
+      "country": "Россия",
+      "status": "Кампания запущена, публикация 28 ноября 2026",
+      "event_key": "solzao-banana-cabana-moscow-zoo-tamarin-guardianship-russia-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Не освещалось, публикация внутри окна. Лёгкая брендовая история с ясным приёмом, подходит для узкого выпуска.",
+      "image_url": "https://cdn.sostav.ru/images/news/2026/11/28/zvsd6qbm.jpg",
+      "image_credit": "Sostav / Solzão",
+      "image_page": "https://www.sostav.ru/publication/solz-o-nashel-neobychnykh-ambassadorov-dlya-novogo-gelya-dlya-dusha-88991.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Sostav: Solzão нашел необычных амбассадоров для нового геля для душа",
+          "url": "https://www.sostav.ru/publication/solz-o-nashel-neobychnykh-ambassadorov-dlya-novogo-gelya-dlya-dusha-88991.html",
+          "primary": true,
+          "evidence": "Бренд взял под опеку четырех редких приматов в Московском зоопарке"
+        }
+      ],
+      "rubric": "branded",
+      "direction_only": true,
+      "id": "n261130-17",
+      "issue": "i2026-11-30",
+      "order": 17,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777213+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/3f335db323e2862a76d3.jpg",
+        "source_url": "https://cdn.sostav.ru/images/news/2026/11/28/zvsd6qbm.jpg",
+        "alt": "Solzão взял под опеку четырёх тамаринов и вывел их на упаковку геля",
+        "credit": "Sostav / Solzão",
+        "link": "https://www.sostav.ru/publication/solz-o-nashel-neobychnykh-ambassadorov-dlya-novogo-gelya-dlya-dusha-88991.html",
+        "caption": "Sostav / Solzão",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.108972+03:00"
+      }
+    },
+    {
+      "title": "The Purple Cafe",
+      "headline": "Colgate вместо ролика снял шесть историй, где белая улыбка решает любой конфликт",
+      "cover_word": "Паста вместо рекламы",
+      "dek": "Шестисерийная микродрама Colgate Visible White Purple с актёрами Болливуда и блогерами вышла 27 ноября.",
+      "what": "Colgate-Palmolive India запустила для зубной пасты Visible White Purple шестисерийную микродраму The Purple Cafe. Пресс-релиз датирован 27 ноября 2026. В актёрском составе Каран Такер, Аюш Шарма, Комал Пандей, Сакши Шивдасани, Аналий Серехо и Шришти Шривастава: сочетание болливудских актёров и интернет-персонажей. Серии называются Makeup Frenemies, Casting Call, Clash of the Vloggers, Bro Code, Here Comes the SIL! и Designer Knows Best.",
+      "mechanics": "Каждая серия строится вокруг бытового конфликта: соперничество визажисток, кастинг, ссора блогеров, мужская дружба, свекровь, дизайнер. Герои-аутсайдеры решают проблему, а белоснежная улыбка становится развязкой сюжета, то есть продукт встроен в драматургию, а не показан в паузе. Сериал назван первой главой более широкой кампании: дальше обещаны коллаборации с креаторами, соцконтент, кинотеатры и офлайн-кафе Purple Cafe. Директор по маркетингу Акаш Парех сказал, что цель уйти от привычного ролика. Креативный директор Джуностон Матхана описал формат как размывание границы между рекламой и развлечением. Площадки, продакшн и агентство в открытом релизе не названы, ссылки на видео нет.",
+      "why": "Крупный FMCG-бренд меняет рекламный ролик на сериал с шестью сюжетами под разные сценарии конфликта. Это пример разбиения одного продукта на несколько жанровых историй.",
+      "country": "Индия",
+      "status": "Серия вышла, кампания продолжится в 2026–2027",
+      "event_key": "colgate-visible-white-purple-purple-cafe-six-part-microdrama-india-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале. Релиз 27 ноября внутри окна. Подходит под бренд-микродрамы с понятной механикой. Первоисточник ANI/PRNewswire закрыт (403), читал отраслевую публикацию MxMIndia с текстом релиза.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.mxmindia.com/marketing/colgate-visible-white-purple-launches-six-part-micro-drama-series",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "MxMIndia: Colgate Visible White Purple launches six-part micro-drama series",
+          "url": "https://www.mxmindia.com/marketing/colgate-visible-white-purple-launches-six-part-micro-drama-series",
+          "primary": true,
+          "evidence": "blur the lines between branded communication and entertainment"
+        },
+        {
+          "label": "Business Standard / ANI (пресс-релиз, не открыт)",
+          "url": "https://www.business-standard.com/content/press-releases-ani/colgate-visible-white-purple-evolves-from-making-ads-starts-making-drama-series-instead-126112700935_1.html",
+          "primary": false,
+          "evidence": "Colgate Visible White Purple Evolves From Making Ads & Starts Making Drama Series Instead"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": false,
+      "id": "n261130-18",
+      "issue": "i2026-11-30",
+      "order": 18,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777265+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-4994b9b49ba1653f7b8b.svg",
+        "source_url": "",
+        "alt": "Colgate вместо ролика снял шесть историй, где белая улыбка решает любой конфликт",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109021+03:00"
+      }
+    },
+    {
+      "title": "恋はだるすぎる！",
+      "headline": "Создатели вирусных диалогов выпустили сериал только из разговоров о любви: 15 пятниц в Shorts, Reels и TikTok",
+      "cover_word": "Сериал из болтовни",
+      "dek": "Первая серия вышла 27 ноября в 20:00, дальше по пятницам на трёх вертикальных площадках.",
+      "what": "Студия sukima, создавшая аккаунт «あの卓が気になる» (больше 100 млн просмотров в TikTok и Instagram), запустила короткий сериал «恋はだるすぎる！». Он выходит с 27 ноября 2026 в 20:00 по Токио и далее каждую пятницу в то же время. Всего запланировано 15 серий. Режиссёр и сценарист Ёсида Ан, в ролях Кудо Мио, Сето Рико, Нагасава Ицуки и Хидака Нанами, музыку делает Nanae из Natsudaidai.",
+      "mechanics": "Сюжет двух токийских подруг к концу двадцатых построен только на разговорах о любви: переписки в LINE, безответная влюблённость, знакомство с уже занятыми. Одна и та же серия выходит одновременно в TikTok, Instagram Reels и YouTube Shorts, у всех трёх аккаунтов общее имя @koidarusugi. В Instagram постепенно публикуют профили героинь. Конкурсов и интерактива в релизе нет. Авторы формулируют идею так: такие разговоры утомительны, но приятны. Продолжительность серий и подробное описание эпизодов не раскрыты.",
+      "why": "Авторы дорожки подслушанных диалогов переходят от отдельных скетчей к сериализации с фиксированным еженедельным слотом. Готовая аудитория аккаунта становится стартовым трафиком для нового сериала.",
+      "country": "Япония",
+      "status": "Идёт: первая серия 27 ноября, 15 серий по пятницам",
+      "event_key": "sukima-koi-wa-darusugi-weekly-short-drama-launch-japan-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Первая серия вышла 27 ноября, внутри окна. Не освещалось. Прямой источник PR TIMES открыт полностью; сами серии не смотрел.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000000001.000195429.html",
+      "video_url": "https://www.instagram.com/koidarusugi/",
+      "sources": [
+        {
+          "label": "PR TIMES (sukima): «恋はだるすぎる！» 11月27日配信開始",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000195429.html",
+          "primary": true,
+          "evidence": "TikTok、Instagram Reels、YouTube Shortsで毎週金曜20時に配信"
+        },
+        {
+          "label": "静岡新聞アットエス (перепечатка)",
+          "url": "https://www.at-s.com/feed/article/pr_times/2107930.html",
+          "primary": false,
+          "evidence": "「恋はだるすぎる！」11月27日配信開始"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": false,
+      "id": "n261130-19",
+      "issue": "i2026-11-30",
+      "order": 19,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777503+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-8269dd403e22e0475322.svg",
+        "source_url": "",
+        "alt": "Создатели вирусных диалогов выпустили сериал только из разговоров о любви: 15 пятниц в Shorts, Reels и TikTok",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": {
+        "label": "Видео проекта",
+        "url": "https://www.instagram.com/koidarusugi/"
+      },
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109089+03:00"
+      }
+    },
+    {
+      "title": "Pocket Cinema+",
+      "headline": "Двое выпускников открыли в Лос-Анджелесе приложение микросериалов без ИИ и ищут съёмки во Франции",
+      "cover_word": "Микросериалы без ИИ",
+      "dek": "Pocket Cinema+ стартовало с вестерном про самурая, научной фантастикой и криминальной серией.",
+      "what": "Режиссёры Лада Егорова и Тьяго Арагон запустили в Лос-Анджелесе независимое приложение микросериалов Pocket Cinema+. Эксклюзив Deadline вышел около 27 ноября 2026. Платформа обещает показывать вертикальные и горизонтальные серии. В стартовой подборке Blades & Bullets (самурай и ковбой), Journey To Origin (фантастика про выжившего и андроида) и The Price Of Yesterday (криминал). Проект финансируют сами основатели, часть денег пришла от инициативы STARZ #TakeTheLead.",
+      "mechanics": "Главное позиционирование: живая съёмка и отказ от ИИ в производстве. Основатели ведут переговоры с женевско-парижской компанией Denan Productions о съёмках во Франции: бюджет серии 60–100 тысяч долларов, первой может стать хоррор-серия, язык английский или французский. Егорова писала, ставила и продюсировала часть проектов сама. Цены подписки и конкретных сроков запуска во Франции в открытом тексте нет.",
+      "why": "Среди крупных игроков микродрамы это попытка занять нишу жанровых серий с заявленным отказом от ИИ и с мостом США и Франции для начинающих режиссёров.",
+      "country": "США",
+      "status": "Приложение запущено, французские съёмки в переговорах",
+      "event_key": "pocket-cinema-plus-la-microseries-app-launch-us-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось, эксклюзив Deadline внутри окна. Страница Deadline закрыта (402), поэтому детали сверены по републикации Analytics Insight; первоисточник не открыт напрямую.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.analyticsinsight.net/news/pocket-cinema-enters-the-microdrama-market-with-original-live-action-series",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Analytics Insight: Pocket Cinema+ Enters the Microdrama Market",
+          "url": "https://www.analyticsinsight.net/news/pocket-cinema-enters-the-microdrama-market-with-original-live-action-series",
+          "primary": true,
+          "evidence": "both vertical and horizontal formats"
+        },
+        {
+          "label": "Deadline: Gen Z Filmmakers Launch LA-Based Microseries App Pocket Cinema (эксклюзив, закрыт)",
+          "url": "https://deadline.com/2026/11/gen-z-filmmakers-launch-la-microseries-app-pocket-cinema-1237234224/",
+          "primary": false,
+          "evidence": "launched LA-based platform Pocket Cinema+, an independent microseries streaming app"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": false,
+      "id": "n261130-20",
+      "issue": "i2026-11-30",
+      "order": 20,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.777716+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-3247263eaf73c4001337.svg",
+        "source_url": "",
+        "alt": "Двое выпускников открыли в Лос-Анджелесе приложение микросериалов без ИИ и ищут съёмки во Франции",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109140+03:00"
+      }
+    },
+    {
+      "title": "Débora",
+      "headline": "Seriella и VRA снимают 42 вертикальные серии о библейской Деворе для церковной платформы",
+      "cover_word": "Библия в вертикали",
+      "dek": "Первая вертикальная новела студии Record выйдет на Univer Vídeo в 2027 году.",
+      "what": "Бразильская Seriella Productions (библейская ткань группы Record) вместе с VRA Production начала съёмки «Débora»: это первая вертикальная новела студии. 42 серии выйдут на платформе Univer Vídeo, связанной с Универсальной церковью Царства Божия, премьера запланирована на 2027 год. Публикация датирована 27 ноября 2026. Режиссёр Винченцо Ричи, сценарий Стефани Мендес под надзором Кристиане Кардозу. В ролях Натали Лоубак, Миро Морейра, Джулия Рибас, Карлос Касагранде, София Валверде и Оскар Магрини.",
+      "mechanics": "Сюжет основан на Книге Судей: пророчица и судья Девора ведёт освобождение Израиля от царя Иавина и его полководца Сисары. Новелла задумана с нуля как мобильный формат, а не как переделка горизонтального проекта. У VRA уже есть опыт: компания сняла 85 вертикальных микродрам за 14 месяцев для Kwai и NXTV. Длительность серий, бюджет и точная дата выхода в источнике не названы.",
+      "why": "Церковная медиасеть выводит классический конфессиональный жанр в вертикаль и использует производственный темп студии, привыкшей к потоку микродрам.",
+      "country": "Бразилия",
+      "status": "Производство началось, премьера в 2027",
+      "event_key": "seriella-vra-debora-vertical-novela-univer-video-brazil-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Публикация 27 ноября внутри окна, это первая вертикальная новела Seriella и пример рынка вне США. Открыт один русский/испаноязычный отраслевой источник; официального релиза не нашёл.",
+      "image_url": "https://cveintiuno.com/wp-content/uploads/2026/11/debora-620.jpg",
+      "image_credit": "Seriella Productions / VRA Production (через cveintiuno)",
+      "image_page": "https://cveintiuno.com/seriella-incursiona-en-los-microdramas-con-una-serie-vertical-biblica-para-univer-video/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "cveintiuno: Seriella incursiona en los microdramas con una serie vertical bíblica",
+          "url": "https://cveintiuno.com/seriella-incursiona-en-los-microdramas-con-una-serie-vertical-biblica-para-univer-video/",
+          "primary": true,
+          "evidence": "primera novela vertical de Seriella, concebida desde el origen como contenido mobile-first"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": false,
+      "id": "n261130-21",
+      "issue": "i2026-11-30",
+      "order": 21,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.778174+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/8a3269d2ca7837a3962e.jpg",
+        "source_url": "https://cveintiuno.com/wp-content/uploads/2026/11/debora-620.jpg",
+        "alt": "Seriella и VRA снимают 42 вертикальные серии о библейской Деворе для церковной платформы",
+        "credit": "Seriella Productions / VRA Production (через cveintiuno)",
+        "link": "https://cveintiuno.com/seriella-incursiona-en-los-microdramas-con-una-serie-vertical-biblica-para-univer-video/",
+        "caption": "Seriella Productions / VRA Production (через cveintiuno)",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109184+03:00"
+      }
+    },
+    {
+      "title": "Lift Your Protection",
+      "headline": "HDFC Life продаёт страхование жизни через четыре серии в одном лифте",
+      "cover_word": "Страховка на этаж",
+      "dek": "Четырёхсерийная микродрама о людях в лифте выходит на цифровых и соцканалах страховщика.",
+      "what": "Индийский страховщик HDFC Life выпустил цифровую микродраму Lift Your Protection из четырёх серий. Страница отраслевого издания датирована 13 ноября 2026, пресс-релиз синдицировали 26 ноября. В центре четыре человека, которые делят лифт, и каждый занят своими планами и обязанностями. Состав в источнике, который удалось открыть, не назван. По другим публикациям, в проекте занят телеактёр Хитен Теджвани.",
+      "mechanics": "Вся история разворачивается в одной бытовой поездке на лифте, где неожиданный поворот прерывает рутину героев. Идея серии: люди планируют многое в жизни, но откладывают финансовую подготовку к непредвиденному, и это подводит к теме срочного страхования. Директор по маркетингу Притика Шах сказала, что формат микродрамы сейчас популярен. Площадки, агентство и продакшн в открытом материале не указаны: издания расходятся, называя McCann India или Span Communications. Цифр просмотров нет.",
+      "why": "Страхование жизни сложно показать в обычном ролике, и бренд ищет молодую аудиторию через формат с одной локацией и четырьмя героями.",
+      "country": "Индия",
+      "status": "Запущено в ноябре 2026",
+      "event_key": "hdfc-life-lift-your-protection-four-part-microdrama-india-2026-11-13",
+      "date_iso": "2026-11-13",
+      "first_published_at": "2026-11-13",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Дата 13 ноября чуть раньше окна, пресс-релиз повторили 26 ноября. Подходит как пример бренд-микродрамы в Индии с одной локацией. Детали состава и агентства не подтверждены.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.adgully.com/post/23756/hdfc-life-launches-lift-your-protection-microdrama-series-to-engage-young-audiences",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Adgully: HDFC Life launches Lift Your Protection",
+          "url": "https://www.adgully.com/post/23756/hdfc-life-launches-lift-your-protection-microdrama-series-to-engage-young-audiences",
+          "primary": true,
+          "evidence": "four-episode digital microdrama series, set during an everyday elevator ride"
+        },
+        {
+          "label": "The Tribune (PR Newswire, не открыт)",
+          "url": "https://www.tribuneindia.com/news/business/hdfc-life-launches-lift-your-protection-a-digital-microdrama-series-to-drive-relevance-of-life-insurance-among-younger-audiences",
+          "primary": false,
+          "evidence": "HDFC Life launches Lift Your Protection digital microdrama series"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": true,
+      "id": "n261130-22",
+      "issue": "i2026-11-30",
+      "order": 22,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.778233+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-f0fcbd83b72141627e14.svg",
+        "source_url": "",
+        "alt": "HDFC Life продаёт страхование жизни через четыре серии в одном лифте",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109230+03:00"
+      }
+    },
+    {
+      "title": "DramaWave × WGA",
+      "headline": "27 сценаристов DramaWave объединились в профсоюз WGA: первая штатная команда микродрам",
+      "cover_word": "Профсоюз микродрам",
+      "dek": "WGA West представит интересы штатных авторов вертикальных сериалов; переговоры пока не назначены.",
+      "what": "Штатные сценаристы микродрам-приложения DramaWave вступили в Гильдию сценаристов Америки (WGA West). Сообщение Deadline вышло 17 ноября 2026: гильдия объявила результат проверки карточек в понедельник. Авторы подали письмо с требованием признания 28 октября, компания добровольно признала профсоюз до проверки. В группе 27 человек, организация началась летом, штат в основном удалённый и расположен в Лос-Анджелесе.",
+      "mechanics": "Авторы хотят вести переговоры о зарплате и льготах, гарантиях занятости, справедливой системе титров и ограничениях на использование ИИ в сценарной работе. Старший сценарист Питер Форбс сказал, что им нравится писать для быстро растущей аудитории, и похвалил компанию за быстрое признание. Президент WGA West Мишель Малруни назвала микродрамы растущей частью индустрии. Даты переговоров первого контракта не назначены, цифр выпуска сериалов в сообщении нет.",
+      "why": "Вертикальные сериалы выходят из режима разового фриланса: у конвейера появляется юридическая рамка для титров и ИИ.",
+      "country": "США",
+      "status": "Признан добровольно, переговоры не начались",
+      "event_key": "dramawave-wga-west-writers-unionize-microdrama-us-2026-11-17",
+      "date_iso": "2026-11-17",
+      "first_published_at": "2026-11-17",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале. 17 ноября раньше окна, сохранена настоящая дата; тема важна для всех, кто нанимает авторов вертикальных проектов. Открыта синдикация Deadline на Yahoo.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.yahoo.com/entertainment/tv/articles/microdrama-writers-dramawave-unionize-wga-010000935.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Deadline через Yahoo: Microdrama Writers At DramaWave Unionize With WGA West",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/microdrama-writers-dramawave-unionize-wga-010000935.html",
+          "primary": true,
+          "evidence": "guardrails on AI use in writing"
+        },
+        {
+          "label": "Variety: Microdrama Writers at DramaWave Organize With WGA (не открыт)",
+          "url": "https://variety.com/2026/digital/news/wga-dramawave-microdrama-deal-1236949691/",
+          "primary": false,
+          "evidence": "Microdrama Writers at DramaWave Organize With WGA"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": true,
+      "id": "n261130-23",
+      "issue": "i2026-11-30",
+      "order": 23,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.778451+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-ee7b3ab91122a27c099d.svg",
+        "source_url": "",
+        "alt": "27 сценаристов DramaWave объединились в профсоюз WGA: первая штатная команда микродрам",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109276+03:00"
+      }
+    },
+    {
+      "title": "架空の舞台",
+      "headline": "Дизайнер выпустил первый 49-секундный вертикальный ролик серии о мире без социальных проблем, снятый в Meta Muse",
+      "cover_word": "Мир без проблем",
+      "dek": "Серия ИИ-постановок в Instagram и YouTube Shorts: первая работа о выброшенной одежде.",
+      "what": "Токийская студия STEKKEY запустила серию «架空の舞台» («Вымышленная сцена»): ИИ-видео о том, как выглядело бы общество, где социальные проблемы уже решены. Первая работа «余る服、届かない一着» вышла 27 ноября 2026, релиз опубликован 28 ноября. Автор Такахиса Сунаоси, творческий псевдоним SUNA. Видео длится 49 секунд и сделано в вертикальном формате.",
+      "mechanics": "Каждая работа серии длится не больше минуты и посвящена одной теме, о которой автор писал как эксперт Yahoo! News. В первом выпуске нет диалогов: на сцене гора одежды, люди повторяют одни и те же действия, затем ребёнок выбирает вещь и выходит к свету. Видео создано с помощью Muse от Meta и опубликовано в Instagram (@suna_sunaoshi) и YouTube Shorts. Серия обещана к продолжению, график выпусков не назван.",
+      "why": "Одиночный автор строит сериальную рамку из серии минутных сцен вокруг общественных тем и публикует их сразу на двух вертикальных площадках.",
+      "country": "Япония",
+      "status": "Первая работа вышла 27 ноября, серия продолжится",
+      "event_key": "stekkey-kakuu-no-butai-ai-vertical-series-first-work-japan-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Первая работа вышла 27 ноября, внутри окна. Пока один выпуск, поэтому карточка компактная; для расширенного журнала. Видео не смотрел.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://news.toremaga.com/entertainment/art/4379800.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Toremaga: AI-видеопроект «架空の舞台» начал работу",
+          "url": "https://news.toremaga.com/entertainment/art/4379800.html",
+          "primary": true,
+          "evidence": "余る服、届かない一着"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": true,
+      "id": "n261130-24",
+      "issue": "i2026-11-30",
+      "order": 24,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.778663+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-72f25af3b81c1f6bd628.svg",
+        "source_url": "",
+        "alt": "Дизайнер выпустил первый 49-секундный вертикальный ролик серии о мире без социальных проблем, снятый в Meta Muse",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109322+03:00"
+      }
+    },
+    {
+      "title": "YES!",
+      "headline": "В немецкой микродраме про сбежавшую невесту шампанье и украшения встроены в сюжет",
+      "cover_word": "Бренды в сюжете",
+      "dek": "60 серий по 1–2 минуты, съёмки за пять дней у озера, запуск в Q4 на платформе EILIN.",
+      "what": "Немецкая вертикальная драма YES! из 60 серий по 1–2 минуты в формате 9:16 рассказывает о невесте, которая исчезает на собственной свадьбе. Каждая серия заканчивается клиффхэнгером. Продюсер Victus Films (Мюнхен), автор, шоураннер и исполнитель одной из ролей Бен Бласкович, режиссёр Лаура Тис. Съёмки шли с 31 августа по 4 сентября 2026 в одном месте на озере Шлирзее, публикация о проекте от 14 сентября. В ролях инфлюенсеры Анна Вайс, Кэти Хуммельс и Доминик Грубер.",
+      "mechanics": "Бренды Taittinger и Glambou интегрированы по схеме Product-to-Plot: шампанское и украшения становятся частью истории, а не рекламной паузой, ведь свадьба оправдывает оба продукта. Агентство Brandplace (Мюнхен) отвечает за размещение. Оба бренда получают лицензированные вертикальные нарезки для своих каналов. Запуск запланирован на четвёртый квартал 2026 на мобильной платформе EILIN (Vertical Minds), также серию будут продвигать через соцсети актёров и лицензировать за рубеж. Точная дата и результаты в источнике не названы.",
+      "why": "Платформа EILIN стартует 1 декабря, и YES! один из её первых брендированных проектов с описанной схемой интеграции.",
+      "country": "Германия",
+      "status": "Съёмки завершены, запуск в Q4 2026",
+      "event_key": "victus-films-yes-vertical-drama-product-to-plot-germany-2026-09-14",
+      "date_iso": "2026-09-14",
+      "first_published_at": "2026-09-14",
+      "date_precision": "day",
+      "selected_because": "Не освещалось отдельно. Источник от 14 сентября старше окна, но запуск платформы EILIN 1 декабря делает тему актуальной сейчас. Дата запуска сериала не подтверждена.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.marketingscout.com/news/vertical-drama-yes-integriert-marken-und-influencer-in-smartphone-serie/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Marketing Scout: Vertical Drama YES! integriert Marken und Influencer",
+          "url": "https://www.marketingscout.com/news/vertical-drama-yes-integriert-marken-und-influencer-in-smartphone-serie/",
+          "primary": true,
+          "evidence": "Product-to-Plot"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": true,
+      "id": "n261130-25",
+      "issue": "i2026-11-30",
+      "order": 25,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.779085+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-a575ddc70023a0c842e7.svg",
+        "source_url": "",
+        "alt": "В немецкой микродраме про сбежавшую невесту шампанье и украшения встроены в сюжет",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109367+03:00"
+      }
+    },
+    {
+      "title": "Charmed by a Southern Monster",
+      "headline": "Bravo выпустила первую сценарную микродраму: Крейг Коновер играет «убийцу» только в мобильном приложении Peacock",
+      "cover_word": "Bravo в вертикали",
+      "dek": "Премьера 9 ноября: серии доступны только внутри мобильного приложения Peacock.",
+      "what": "Bravo выпустила первую оригинальную сценарную микродраму Charmed by a Southern Monster. Премьера состоялась в понедельник 9 ноября 2026 исключительно в мобильном приложении Peacock. Главные роли сыграли Крейг Коновер (Хантер Колдуэлл) и Николь Маттокс (Мэйв Марчант), информация со страницы Bravo.",
+      "mechanics": "Страница Bravo не раскрывает число серий, длительность и график выхода. По другим публикациям, героиня — корпоративный «решала», которую посылают уговорить и соблазнить предполагаемого убийцу продать семейное поместье. Звезда реалити-шоу Southern Charm играет вымышленного персонажа, а выход приурочен к 12-му сезону родительского шоу. Эксклюзивность только в мобильном приложении выделяет проект среди обычных стриминг-премьер.",
+      "why": "Реалити-канал использует героя своего шоу как вход в сценарную микродраму и ведёт зрителя в мобильное приложение. Результатов просмотров пока нет.",
+      "country": "США",
+      "status": "Вышла 9 ноября, только в мобильном приложении Peacock",
+      "event_key": "bravo-charmed-by-a-southern-monster-peacock-mobile-premiere-us-2026-11-09",
+      "date_iso": "2026-11-09",
+      "first_published_at": "2026-11-09",
+      "date_precision": "day",
+      "selected_because": "Заказ Bravo был в журнале 23 октября, а сама премьера и её устройство нет. 9 ноября внутри четырёх недель. Карточка компактная: подробности не подтверждены страницей канала.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.bravotv.com/the-daily-dish/charmed-by-a-southern-monster-with-craig-conover-everything-to-know",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Bravo: Everything to know about Charmed by a Southern Monster",
+          "url": "https://www.bravotv.com/the-daily-dish/charmed-by-a-southern-monster-with-craig-conover-everything-to-know",
+          "primary": true,
+          "evidence": "premieres Monday, Nov. 9, exclusively on the Peacock mobile app"
+        }
+      ],
+      "rubric": "short",
+      "direction_only": true,
+      "id": "n261130-26",
+      "issue": "i2026-11-30",
+      "order": 26,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.779305+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-4ddd65adc0177d4c4e89.svg",
+        "source_url": "",
+        "alt": "Bravo выпустила первую сценарную микродраму: Крейг Коновер играет «убийцу» только в мобильном приложении Peacock",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109417+03:00"
+      }
+    },
+    {
+      "title": "MGM Classic",
+      "headline": "Fox и MGM Resorts придумали ежегодный футбольный уикенд в Вегасе и открыли им сезон 2027",
+      "cover_word": "Вегас открывает сезон",
+      "dek": "Texas Tech и USC сыграют 27 августа 2027 в Allegiant Stadium: сезон Fox откроет пятничный матч.",
+      "what": "Fox Sports и MGM Resorts International объявили 28 ноября 2026 новое многолетнее событие MGM Classic. Первый матч: Texas Tech против USC, пятница, 27 августа 2027, Allegiant Stadium в Лас-Вегасе. Игра станет первой в пятничной линейке Fox College Football Friday 2027 и пройдёт в прямом эфире Fox. Бренд MGM назван сооздателем события, а не рекламным спонсором. Это первая игра Texas Tech в Лас-Вегасе. Сборные встречались трижды, все победы у USC, последняя в 1995 году. Главный тренер USC Линкольн Райли окажется напротив команды, за которую играл и в которой работал.",
+      "mechanics": "Событие собрано как пакет: матч в эфире плюс выходные в отелях MGM на Стрип с мероприятиями перед игрой. Болельщики, забронировавшие номер в MGM до общей продажи, получают приоритетный доступ к билетам. Продажа билетов, туристические пакеты и детали трансляции будут объявлены позже. В релизе не упомянуты Big Noon Kickoff, время начала и цены. Про «ежегодную традицию» говорит глава MGM Билл Хорнбакл, это заявление, а не подтверждённый график серии.",
+      "why": "Телеканал строит себе собственный сезонный повод: не покупает матч, а придумывает событие вместе с курортным оператором и привязывает билеты к бронированию номеров. Для спорта как шоу это пример упаковки игры в выездной уик-энд.",
+      "country": "США",
+      "status": "Анонс 28 ноября 2026; матч 27 августа 2027, время и детали эфира не объявлены",
+      "event_key": "fox-sports-mgm-resorts-mgm-classic-texas-tech-usc-las-vegas-us-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Событие не освещалось в журнале. Анонс 28 ноября внутри окна мониторинга. Интересно сегодня как новая модель ежегодного события, созданного каналом вместе с отельным оператором. Запрос на другие спортовые кейсы за окно дал мало: см. журнал отсева.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.foxsports.com/stories/presspass/texas-tech-usc-clash-mgm-classic-las-vegas-open-fox-sports-2027-college-football-season",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Fox Sports Press Pass: MGM Classic",
+          "url": "https://www.foxsports.com/stories/presspass/texas-tech-usc-clash-mgm-classic-las-vegas-open-fox-sports-2027-college-football-season",
+          "primary": true,
+          "evidence": "MGM Resorts co-created the event with FOX"
+        },
+        {
+          "label": "Texas Tech Athletics: Texas Tech, USC open 2027 in Vegas for MGM Classic",
+          "url": "https://texastech.com/news/2026/11/28/football-texas-tech-usc-open-2027-in-vegas-for-mgm-classic",
+          "primary": false,
+          "evidence": "Texas Tech, USC open 2027 in Vegas for MGM Classic"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": false,
+      "id": "n261130-27",
+      "issue": "i2026-11-30",
+      "order": 27,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.779518+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-4ff51255936284556e57.svg",
+        "source_url": "",
+        "alt": "Fox и MGM Resorts придумали ежегодный футбольный уикенд в Вегасе и открыли им сезон 2027",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109464+03:00"
+      }
+    },
+    {
+      "title": "Macy's Thanksgiving Day Parade",
+      "headline": "Парад Macy's прошёл на два дня позже: 100 шаров и 90–95% участников пересобрали за два дня",
+      "cover_word": "Парад на два дня позже",
+      "dek": "100-й парад состоялся в субботу 28 ноября, шары полетели, в программу добавили LL Cool J и Глорию Гейнор.",
+      "what": "Столетний парад Macy's, впервые перенесённый из-за непогоды с четверга на субботу 28 ноября, состоялся: шары пролетели над Манхэттеном, а Санта, как обычно, закрыл шествие у Herald Square. NBC и Peacock показали его в 8:30 по восточному времени, Telemundo дублировал эфир. О самом переносе в журнале уже писали; здесь речь о состоявшемся показе и о том, как его пересобрали.",
+      "mechanics": "Решение принимали вместе город, Macy's и NBC. Городские правила запрещают полёт шаров при устойчивом ветре выше 23 миль в час, а прогноз обещал порывы до 65. Шары нужно снимать и вывозить на площадку в Нью-Джерси для повторной подготовки; исполнительный продюсер Уилл Косс сообщал, что процесс, обычно занимающий недели, сожмут примерно до суток. По его словам AP, 90–95% оркестров, групп и артистов смогли перестроить планы на субботу. В программу добавили LL Cool J и Глорию Гейнор. Рекордные 100 шаров и надувных героев включали новых персонажей, в том числе Снуппи в образе Joe Cool; девять бродвейских шоу играли общий медли. Данные о длине медли в источниках расходятся (10 или 14 минут), а о том, состоялся ли заявленный трибьют Долли Партон под руководством Меган Хилти, не подтверждено.",
+      "why": "Массовое уличное шоу на тысячи участников удалось пересобрать за сутки без отмены. Для тех, кто делает большие живые эфиры, это редкий кейс запасного плана.",
+      "country": "США",
+      "status": "Состоялся 28 ноября 2026",
+      "event_key": "nbc-macys-100th-thanksgiving-parade-saturday-held-lineup-changes-us-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Перенос освещался 25 ноября; сам состоявшийся показ и перестройка программы в журнале не описаны. Это событие выходных внутри окна. Материал THR закрыт, детали сверены по NBC и пересказу AP.",
+      "image_url": "https://www.nbc.com/sites/nbcblog/files/styles/scale_862/public/2024/11/macys-thanksgiving-day-parade-floats-1.jpg",
+      "image_credit": "Stephanie Keith / Getty Images. Архивное фото парада 23 ноября 2023 года из материала NBC.",
+      "image_page": "https://www.nbc.com/nbc-insider/2026-macys-thanksgiving-day-parade-moves-to-saturday-november-28",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "NBC Insider: парад Macy's перенесён на субботу 28 ноября",
+          "url": "https://www.nbc.com/nbc-insider/2026-macys-thanksgiving-day-parade-moves-to-saturday-november-28",
+          "primary": true,
+          "evidence": "in the interest of safety"
+        },
+        {
+          "label": "NBC News: парад перенесён из-за погоды",
+          "url": "https://www.nbcnews.com/news/us-news/macys-thanksgiving-day-parade-weather-delay-rcna611355",
+          "primary": false,
+          "evidence": "The safety of our participants and spectators is our top priority."
+        },
+        {
+          "label": "Yahoo News live: итоги парада 28 ноября",
+          "url": "https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html",
+          "primary": false,
+          "evidence": "Santa has arrived! Thanks for joining us for the 100th Macy's Thanksgiving Day Parade."
+        }
+      ],
+      "rubric": "event",
+      "direction_only": false,
+      "id": "n261130-28",
+      "issue": "i2026-11-30",
+      "order": 28,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780109+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/c217f31ccf3b4b0ef10c.jpg",
+        "source_url": "https://www.nbc.com/sites/nbcblog/files/styles/scale_862/public/2024/11/macys-thanksgiving-day-parade-floats-1.jpg",
+        "alt": "Парад Macy's прошёл на два дня позже: 100 шаров и 90–95% участников пересобрали за два дня",
+        "credit": "Stephanie Keith / Getty Images. Архивное фото парада 23 ноября 2023 года из материала NBC.",
+        "link": "https://www.nbc.com/nbc-insider/2026-macys-thanksgiving-day-parade-moves-to-saturday-november-28",
+        "caption": "Stephanie Keith / Getty Images. Архивное фото парада 23 ноября 2023 года из материала NBC.",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109518+03:00"
+      }
+    },
+    {
+      "title": "Illuminight Banpaku 2026 Winter",
+      "headline": "Башню Солнца в Осаке покажут в проекционном шоу, а дроны впервые добавят в декабре",
+      "cover_word": "Башня Солнца светится",
+      "dek": "Парк Экспо'70 с 22 ноября показывает два фильма на башне; дрон-шоу пройдёт 25–30 декабря.",
+      "what": "В парке Экспо'70 в Осаке идёт зимний «Illuminight Banpaku»: 20 вечеров с 22 ноября по 30 декабря 2026. Главный номер — проекционное шоу на Башне Солнца, где два фильма связывают Экспо 1970 и 2025 годов; пятиминутный фрагмент поставил Ёити Очиай. Показы идут с 17:00 до 21:00 примерно каждые 15 минут и бесплатны при входе в парк (взрослый билет 450 иен).",
+      "mechanics": "Отдельный платный блок: впервые зимой дрон-шоу от Red Cliff 25–30 декабря на площадке Momijigawa Shibafu, сеансы в 18:00 и 19:40, предварительный билет 3 800 иен для взрослых. К шоу добавлены вечерний пузырьковый показ и фонарики. В павильоне EXPO'70 показывают специальную версию «Back to EXPO'70» по временным билетам. Сюжет фильмов в релизе не раскрыт, видео не смотрел.",
+      "why": "Памятник превращён в экран, а повторный визит продаётся отдельным платным дрон-слотом.",
+      "country": "Япония",
+      "status": "Идёт с 22 ноября, дрон-шоу 25–30 декабря",
+      "event_key": "illuminight-banpaku-2026-winter-tower-of-sun-projection-drone-japan-2026-11-22",
+      "date_iso": "2026-11-22",
+      "first_published_at": "2026-11-22",
+      "date_precision": "day",
+      "selected_because": "Не освещалось. Старт 22 ноября был до окна, найдено поздно; актуально из-за продаж билетов на декабрьское дрон-шоу. Дата публикации релиза подтверждена только как около даты старта продаж билетов.",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/29501/5501/29501-5501-0652f0784b3f547b6194342739950822-3583x2649.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "image_credit": "© Yoichi Ochiai. Официальная визуализация проекционного шоу из пресс-релиза Yoshimoto Kogyo.",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000005501.000029501.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "PR TIMES: Illuminight Banpaku 2026 Winter",
+          "url": "https://prtimes.jp/main/html/rd/p/000005501.000029501.html",
+          "primary": true,
+          "evidence": "Illuminight Banpaku Drone Show"
+        }
+      ],
+      "rubric": "event",
+      "direction_only": false,
+      "id": "n261130-29",
+      "issue": "i2026-11-30",
+      "order": 29,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780316+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/85d9b0bc782c36d838be.jpg",
+        "source_url": "https://prcdn.freetls.fastly.net/release_image/29501/5501/29501-5501-0652f0784b3f547b6194342739950822-3583x2649.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+        "alt": "Башню Солнца в Осаке покажут в проекционном шоу, а дроны впервые добавят в декабре",
+        "credit": "© Yoichi Ochiai. Официальная визуализация проекционного шоу из пресс-релиза Yoshimoto Kogyo.",
+        "link": "https://prtimes.jp/main/html/rd/p/000005501.000029501.html",
+        "caption": "© Yoichi Ochiai. Официальная визуализация проекционного шоу из пресс-релиза Yoshimoto Kogyo.",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109562+03:00"
+      }
+    },
+    {
+      "title": "Wer stiehlt Knossi die Show?",
+      "headline": "Knossi превращает студию ProSieben в стрим-комнату, а Джоко играет против него",
+      "cover_word": "Студия как стрим",
+      "dek": "Выпуск 29 ноября: соперники сидят в своих стрим-комнатах, приз — собственное прайм-тайм шоу.",
+      "what": "В воскресенье 29 ноября в 20:15 ProSieben показал пятый выпуск 12-го сезона «Wer stiehlt mir die Show?» с подзаголовком «Wer stiehlt Knossi die Show?». Стример Knossi победил в состязании за право вести программу, и Джоко Винтершайдт, обычный ведущий, теперь сам играет за ратепультом. Параллельно идёт бесплатный прямой эфир на Joyn. Продюсер на странице Joyn не назван.",
+      "mechanics": "Девиз выпуска «Wer streamt hier die Show?»: студия оформлена как большой стрим-сетап, ведущий стол стал пультом управления трансляцией, зрители в зале играют роль подписчиков, а чат идёт в течение всего эфира. Соперники сидят не за обычными столами, а в собственных стрим-комнатах. Против Knossi играют Каролин Кебекус, баскетболист Мориц Вагнер и сам Джоко, плюс уайлд-кард из зала. Победитель финала получает собственную прайм-тайм-программу на ProSieben. По данным Joyn, Knossi получил 70 евро из кошелька Джоко, и эти деньги разыгрывают среди зрителей. Что именно происходит в игровых раундах, в анонсе не раскрыто.",
+      "why": "Классический квиз-формат меняет не вопросы, а саму сцену: язык и правила стримера встроены в телевизионное шоу, а зал превращён в аудиторию канала. Для тех, кто придумывает гибриды ТВ и стриминга, это рабочий пример.",
+      "country": "Германия",
+      "status": "Вышел в эфир 29 ноября 2026, параллельный стрим на Joyn",
+      "event_key": "prosieben-wer-stiehlt-knossi-die-show-streaming-studio-germany-2026-11-29",
+      "date_iso": "2026-11-29",
+      "first_published_at": "2026-11-29",
+      "date_precision": "day",
+      "selected_because": "Состоявшийся показ воскресенья, ещё не освещался в журнале. Дата первой публикации анонса на Joyn не подтверждена, дата эфира известна. Пресс-релиз ProSieben не найден: основа — страница Joyn, принадлежащая тому же холдингу.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.joyn.de/bts/serien/wer-stiehlt-mir-die-show/wer-stiehlt-knossi-die-show-knossi-macht-seine-primetime-show-zum-streaming-event-221863",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Joyn: Knossi macht seine Primetime-Show zum Streaming-Event",
+          "url": "https://www.joyn.de/bts/serien/wer-stiehlt-mir-die-show/wer-stiehlt-knossi-die-show-knossi-macht-seine-primetime-show-zum-streaming-event-221863",
+          "primary": true,
+          "evidence": "Wer streamt hier die Show?"
+        },
+        {
+          "label": "Pressure Magazine: Staffel 12 (по сводке поиска, страница не открывалась)",
+          "url": "https://www.pressure-magazine.de/news/wer-stiehlt-mir-die-show-staffel-12-kandidaten-287074/",
+          "primary": false,
+          "evidence": "Wer stiehlt mir die Show? Staffel 12: Die Kandidaten im Porträt"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": false,
+      "id": "n261130-30",
+      "issue": "i2026-11-30",
+      "order": 30,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780374+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-7688778f21edb7399127.svg",
+        "source_url": "",
+        "alt": "Knossi превращает студию ProSieben в стрим-комнату, а Джоко играет против него",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109613+03:00"
+      }
+    },
+    {
+      "title": "裏垢ウララカ",
+      "headline": "В ABEMA гости анонимно пишут в тайный аккаунт, а студия обсуждает посты без авторов",
+      "cover_word": "Тайный аккаунт студии",
+      "dek": "Токшоу Акиры Кавасимы стартовало 28 ноября: 12 выпусков по субботам, автор поста не раскрывается.",
+      "what": "ABEMA 28 ноября в 23:00 по Токио запустила оригинальное токшоу «裏垢ウララカ» (условно «Тайный аккаунт»). Ведёт Акира Кавасима из дуэта Kirin. Первый сезон — 12 выпусков, новые серии выходят по субботам, прошлые доступны бесплатно. Гости первого выпуска: Рио Утида, Мику Канамура (Hinatazaka46), Кадзунобу Кубота, JO из &TEAM, Акиёси Накао и First Summer Uika.",
+      "mechanics": "Гости анонимно публикуют бытовые жалобы и откровенные мнения в специальный аккаунт передачи, а студия обсуждает посты, не зная автора. По данным релиза, имена авторов не раскрываются. Добавлены три рубрики: «表垢警察» достаёт старые неловкие посты знаменитостей (первым стал пост самого Кавасимы 2012 года), «裏垢ウラワザ» (содержание в источниках не раскрыто) и «あの炎上かばってみた！», где разбирают прошлые скандалы и ищут, что в них можно защитить. В первом выпуске спорили о манерах, например о заказе напитка к еде и о караоке без пауз.",
+      "why": "Соцсеть превращена в правило игры: анонимность авторов постов делает обсуждение честнее, а не только громче. Это понятная заготовка для локальных адаптаций.",
+      "country": "Япония",
+      "status": "Идёт: старт 28 ноября 2026, 12 выпусков по субботам",
+      "event_key": "abema-uraaka-urarka-sns-talk-variety-premiere-japan-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Первый эфир прошёл в субботу, внутри окна. Раньше в журнале не освещался. Первоисточник — релиз ABEMA на PR TIMES, открыт полностью; выпуски не смотрел.",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/64643/4329/64643-4329-fb8657ba0f5be31d4b6f8dffe94680dc-1536x2184.jpg",
+      "image_credit": "(C) AbemaTV,Inc.",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000004329.000064643.html",
+      "video_url": "https://abema.tv/video/title/90-2067",
+      "sources": [
+        {
+          "label": "PR TIMES (ABEMA): 『裏垢ウララカ』今夜11時より放送スタート",
+          "url": "https://prtimes.jp/main/html/rd/p/000004329.000064643.html",
+          "primary": true,
+          "evidence": "麒麟・川島明MC『裏垢ウララカ』今夜11時より「ABEMA」にてシーズン1が放送スタート"
+        },
+        {
+          "label": "Toremaga: 全12回のシーズン1を毎週土曜に放送 (по сводке поиска)",
+          "url": "https://news.toremaga.com/entertainment/entnews/4379777.html",
+          "primary": false,
+          "evidence": "ABEMA『裏垢ウララカ』、全12回のシーズン1を毎週土曜に放送"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": true,
+      "id": "n261130-31",
+      "issue": "i2026-11-30",
+      "order": 31,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780642+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/a79a00b187c105578ca4.jpg",
+        "source_url": "https://prcdn.freetls.fastly.net/release_image/64643/4329/64643-4329-fb8657ba0f5be31d4b6f8dffe94680dc-1536x2184.jpg",
+        "alt": "В ABEMA гости анонимно пишут в тайный аккаунт, а студия обсуждает посты без авторов",
+        "credit": "(C) AbemaTV,Inc.",
+        "link": "https://prtimes.jp/main/html/rd/p/000004329.000064643.html",
+        "caption": "(C) AbemaTV,Inc.",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": {
+        "label": "Видео проекта",
+        "url": "https://abema.tv/video/title/90-2067"
+      },
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109662+03:00"
+      }
+    },
+    {
+      "title": "shozer",
+      "headline": "Студия «Леттеркенни» самостоятельно запустила три комедии для своего YouTube-бренда",
+      "cover_word": "Свой канал, свой IP",
+      "dek": "New Metric оплатила и сняла слейт shozer сама: анимация, мокьюментари и стендап в лифтах.",
+      "what": "Канадская New Metric Media (Letterkenny, Shoresy) 26 ноября объявила слейт для собственного комедийного бренда shozer: все проекты студия сама утвердила, финансирует и производит. Главный проект — взрослая анимация DIRTS о двух непопулярных овощах-старшеклассниках, голоса Мэй Мартин, Марка Маккинни, Марка Литтла, Райана Беллевилла и Лорен Эш; премьера зимой 2027. Создатели Дейн Кларк, Вивьено Кальдинелли и гендиректор Марк Монтефиоре, производство вместе с Little Black Stone Studios. Кроме неё мокьюментари The Historical History of Canada, нескриптовая короткая серия Elevator Comedy и стендап-спецвыпуски Даниэля Тирадо, Алекса Вуда и Дрю Бема в рамках The Eh List.",
+      "mechanics": "Shozer — собственный D2C-бренд на базе комедийного YouTube-канала, запущенного в 2025 году, с лицензированными и оригинальными материалами (около 20 тайтлов Lionsgate). Модель построена на владении IP с самого начала: студия говорит, что так сможет развивать франшизы на разных платформах. DIRTS и Elevator Comedy делают сразу для горизонтального и вертикального показа. В Elevator Comedy стендап-комики выступают в лифтах перед небольшой аудиторией. Цель, по словам Монтефиоре, — вернуть зрителей возвратными форматами между большими премьерами и найти новых авторов. Бюджеты и платформы релиза DIRTS, кроме YouTube-ориентации бренда, не раскрыты.",
+      "why": "Продакшен-компания строит не сериал, а собственный выход к зрителю: канал, свои права и форматы, которые приводят аудиторию между релизами. Показательный пример перехода от студии заказных работ к медиабренду.",
+      "country": "Канада",
+      "status": "Слейт объявлен 26 ноября 2026; DIRTS ожидается зимой 2027",
+      "event_key": "new-metric-shozer-self-greenlit-comedy-slate-dirts-canada-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-26",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале; публикация C21 внутри окна по соседству с пятницей. Решение «самостоятельно финансировать» и вертикально-горизонтальная съёмка делают кейс интересным для digital. Релиз компании не открыт, перекрёстные детали по сводке поиска (Broadcast Dialogue, AWN).",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.c21media.net/news/new-metrics-shozer-expands-originals-slate-with-adult-animation-mockumentary-titles/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "C21 Media: New Metric's Shozer expands originals slate",
+          "url": "https://www.c21media.net/news/new-metrics-shozer-expands-originals-slate-with-adult-animation-mockumentary-titles/",
+          "primary": true,
+          "evidence": "a trusted destination for comedy"
+        },
+        {
+          "label": "Broadcast Dialogue: New Metric Media unveils comedy slate for shozer (по сводке поиска)",
+          "url": "https://broadcastdialogue.com/new-metric-media-unveils-new-comedy-slate-for-youtube-brand-shozer/",
+          "primary": false,
+          "evidence": "New Metric Media unveils new comedy slate for YouTube brand shozer"
+        }
+      ],
+      "rubric": "digital",
+      "direction_only": false,
+      "id": "n261130-32",
+      "issue": "i2026-11-30",
+      "order": 32,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780697+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-12c2e7ae7dcea13621e9.svg",
+        "source_url": "",
+        "alt": "Студия «Леттеркенни» самостоятельно запустила три комедии для своего YouTube-бренда",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109712+03:00"
+      }
+    },
+    {
+      "title": "BasketballTV",
+      "headline": "DAZN и FIBA собрали баскетбол в одно приложение BasketballTV с мультивью вместо Courtside 1891",
+      "cover_word": "Баскетбол в мультивью",
+      "dek": "Сервис работает с 23 ноября; подписчики старого Courtside 1891 цены не меняют.",
+      "what": "DAZN и FIBA объявили 25 ноября BasketballTV: прямой сервис заменяет Courtside 1891 как официальный OTT FIBA и доступен только через DAZN, запуск 23 ноября. В каталоге турниры FIBA, включая чемпионаты мира, женские и континентальные турниры, олимпийские квалификации, пятое окно квалификации ЧМ-2027 (26 ноября – 1 декабря) и четыре женских континентальных кубка 2027. Клубные лиги: Basketball Champions League, испанская Liga Endesa, французская Betclic Élite, португальская Liga Betclic, британская Super League Basketball, турецкая лига (со звёздочкой, условие в источнике не раскрыто).",
+      "mechanics": "Зритель может смотреть несколько матчей одновременно через мультивью, скачивать трансляции в приложении, видеть живые боксскоры, таблицы и новости. Подписчики Courtside 1891 получают новые соревнования без изменения цены. Список стран в пресс-релизе не дан: доступность контента зависит от рынка. Оригинальных шоу в релизе нет, это пакет прав и продуктовых функций.",
+      "why": "Для спорта как продукта здесь важна упаковка: одно окно вместо набора лиг, а мультивью делает просмотр турнирной недели собственным форматом.",
+      "country": "Международный",
+      "status": "Запущен 23 ноября 2026, анонс 25 ноября",
+      "event_key": "dazn-fiba-basketballtv-launch-multiview-global-2026-11-23",
+      "date_iso": "2026-11-25",
+      "first_published_at": "2026-11-25",
+      "date_precision": "day",
+      "selected_because": "Найдено поздно, через спортивную рассылку 27 ноября; не освещалось. Нужна сверка при расширенной версии: в релизе нет списка рынков. Для узкого выпуска спорта, не для общей версии.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://dazngroup.com/press-room/dazn-fiba-unveil-the-new-home-of-basketball-basketballtv/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "DAZN Group: DAZN and FIBA unveil BasketballTV",
+          "url": "https://dazngroup.com/press-room/dazn-fiba-unveil-the-new-home-of-basketball-basketballtv/",
+          "primary": true,
+          "evidence": "creates a single destination for the best basketball experiences"
+        },
+        {
+          "label": "Sports Broadcasting News, 27 ноября",
+          "url": "https://sportsbroadcastingnews.substack.com/p/sports-broadcasting-news-friday-27th-a10",
+          "primary": false,
+          "evidence": "DAZN launches BasketballTV"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": true,
+      "id": "n261130-33",
+      "issue": "i2026-11-30",
+      "order": 33,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.780937+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-73bbe28c62781cb18fd2.svg",
+        "source_url": "",
+        "alt": "DAZN и FIBA собрали баскетбол в одно приложение BasketballTV с мультивью вместо Courtside 1891",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.109965+03:00"
+      }
+    },
+    {
+      "title": "IMMERSION (Verlatour)",
+      "headline": "В Гонконге зрители играют на световых барабанах и меняют видео на концерте Verlatour",
+      "cover_word": "Зал как инструмент",
+      "dek": "Показ 27–29 ноября в EKCC: движения зрителей снимает 3D-камера, а проекции идут на сцену.",
+      "what": "В Гонконге в EKCC (Unbox EKCC 2026) идёт интерактивный концерт «IMMERSION» французского музыканта Verlatour (Жослен Солер). Показы 27 и 28 ноября в 21:00, 29 ноября в 20:00; около 70 минут без антракта, билет 350 HKD. Представляет департамент досуга и культуры Гонконга. После каждого показа бесплатная диджей-вечеринка на 30 минут; 29 ноября в 18:30 мастер-класс «Play the Show!» на 20 человек.",
+      "mechanics": "Движения и жесты зрителей снимают в реальном времени 3D-сканером (облако точек) и превращают в проекции, вплетённые в оформление сцены. По краю сцены стоят светящиеся интерактивные пэды: зрители собирают с артистом мелодические и ритмические последовательности. Управляющие тотемы позволяют менять звуковые и видеоэффекты. Мест для сидения нет; в описании предупреждение о громком звуке, стробоскопе и дыме, рекомендованный возраст 6 плюс.",
+      "why": "Концерт строится на передаче управления залу: зритель одновременно исполнитель, инструмент и источник изображения. Конкретные приёмы описаны точнее, чем в обычных иммерсивных анонсах.",
+      "country": "Гонконг",
+      "status": "Идёт с 27 по 29 ноября 2026",
+      "event_key": "ekcc-verlatour-immersion-interactive-concert-hongkong-2026-11-27",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Выходные: показ шёл 27–29 ноября, найден через афишу выходных. Дата первой публикации анонса неизвестна (продажа билетов с 29 сентября). Для узкого события-выпуска.",
+      "image_url": "https://www.ekcc.hk/images/event/2026/immersion/IMMERSION-eventbanner-950x540_2.png",
+      "image_credit": "EKCC",
+      "image_page": "https://www.ekcc.hk/en/events/2026/immersion.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "EKCC: IMMERSION by Leisure and Cultural Services Department",
+          "url": "https://www.ekcc.hk/en/events/2026/immersion.html",
+          "primary": true,
+          "evidence": "Real-time 3D point-cloud capture turns audience movements and gestures into projections"
+        }
+      ],
+      "rubric": "event",
+      "direction_only": false,
+      "id": "n261130-34",
+      "issue": "i2026-11-30",
+      "order": 34,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781171+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/f6a815ad3de26adfa2d3.png",
+        "source_url": "https://www.ekcc.hk/images/event/2026/immersion/IMMERSION-eventbanner-950x540_2.png",
+        "alt": "В Гонконге зрители играют на световых барабанах и меняют видео на концерте Verlatour",
+        "credit": "EKCC",
+        "link": "https://www.ekcc.hk/en/events/2026/immersion.html",
+        "caption": "EKCC",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110008+03:00"
+      }
+    },
+    {
+      "title": "Being Sven Hannawald",
+      "headline": "ARD выложила три серии о Ханнавальде: герой сам вспоминает путь от победы до депрессии",
+      "cover_word": "Герой вспоминает сам",
+      "dek": "Дока на три серии вышла в Mediathek 28 ноября, по ТВ покажут в Новый год.",
+      "what": "ARD выпустила в Mediathek документальный сериал «Being Sven Hannawald» из трёх серий. Он вышел 28 ноября 2026. По ТВ в «Das Erste» серии 1 и 2 покажут 1 января 2027 после трансляции Турне четырёх трамплинов, серию 3 — 3 января. Сценарий написали Себастьян Дехнхардт и Марио Коттткамп, продюсер Constantin Entertainment (по справочнику fernsehserien.de и пресс-материалам; страница SWR продюсера не называет).",
+      "mechanics": "Серии названы «Der Traum vom Fliegen», «Freunde & Rivalen» и «Der Preis des Sieges». Первая ведёт от детства в Рудных горах и одинокого переезда в лыжный интернат после падения Стены. Вторая строится на дружбе, которая превращается в соперничество: серебро Нагано, золото ЧМ, давление. Третья начинается с четырёх побед на Турне 2002 и доходит до тяжёлой депрессии и многолетнего возвращения. Рассказывает в основном сам Ханнавальд, ретроспективно и рефлексивно; рядом семья, друзья и свидетели эпохи, среди них Мартин Шмитт, Ян Ульрих и Том Бартельс. Страница SWR ничего не говорит об архивных съёмках и о том, как устроен доступ к герою, поэтому это неизвестно.",
+      "why": "Спортивная биография выстроена вокруг двух мест, где слава и болезнь стоят рядом, а выход привязан к главному событию сезона: ТВ-показ ставят сразу после Турне.",
+      "country": "Германия",
+      "status": "В ARD Mediathek с 28 ноября, по ТВ 1 и 3 января 2027",
+      "event_key": "ard-swr-being-sven-hannawald-three-part-docuseries-mediathek-germany-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-28",
+      "date_precision": "day",
+      "selected_because": "Состоявшаяся премьера выходных, в журнале не освещалась. Интересна сегодня как пример выхода с привязкой к ТВ-событию. Ссылка на сам фильм не получена, детали о производстве сверены по справочникам.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.sportschau.de/regional/swr/swr-being-sven-hannawald-wie-ein-skispringer-zur-legende-wurde-und-fast-daran-zerbrach-100.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Sportschau / SWR: Being Sven Hannawald",
+          "url": "https://www.sportschau.de/regional/swr/swr-being-sven-hannawald-wie-ein-skispringer-zur-legende-wurde-und-fast-daran-zerbrach-100.html",
+          "primary": true,
+          "evidence": "Der Traum vom Fliegen"
+        },
+        {
+          "label": "fernsehserien.de: Being Sven Hannawald",
+          "url": "https://www.fernsehserien.de/being-sven-hannawald",
+          "primary": false,
+          "evidence": "Being Sven Hannawald"
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": false,
+      "id": "n261130-35",
+      "issue": "i2026-11-30",
+      "order": 35,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781225+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-c86ebdef30c8a10a605c.svg",
+        "source_url": "",
+        "alt": "ARD выложила три серии о Ханнавальде: герой сам вспоминает путь от победы до депрессии",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110065+03:00"
+      }
+    },
+    {
+      "title": "One in a Million",
+      "headline": "Frontline впервые отдаёт полнометражку YouTube раньше эфира: десять лет жизни Исраа бесплатно с 1 декабря",
+      "cover_word": "YouTube раньше PBS",
+      "dek": "Фильм, снятый за 10 лет, выйдет на канале Frontline на месяц раньше PBS.",
+      "what": "Frontline объявила, что документальный фильм «One in a Million» выйдет бесплатно на её YouTube-канале во вторник 1 декабря 2026, также в приложении PBS и на pbs.org/frontline. Эфир на PBS ожидается в начале 2027. По данным Deadline, для сериала это первый случай, когда полнометражный фильм выходит на YouTube до телепремьеры. Режиссёры Итаб Аззам и Джек Макиннес.",
+      "mechanics": "Фильм снимали десять лет: он идёт за Исраа с 11 лет, когда семья готовится пересечь Эгейское море, через жизнь в Германии и возвращение в Сирию. Тема: война, изгнание, взросление и идентичность. Картина стартовала на Sundance и получила там приз зрительских симпатий и приз за режиссуру в программе мирового документального кино, затем попала в шорт-листы DOC NYC и IDA. Frontline выкладывает свои фильмы на YouTube почти десять лет, у канала около 5 млн подписчиков; нововведение только порядок: сначала открытая платформа, потом ТВ. Главный редактор Рейни Аронсон-Рат назвала это «захватывающим первым разом». Условия, по которым Frontline получила фильм, в сообщении не раскрыты.",
+      "why": "Фестивальный фильм превращают в бесплатный запуск на YouTube, оставляя телеэфир на потом. Это важный сдвиг для всех, кто распределяет документалки.",
+      "country": "США",
+      "status": "Выход 1 декабря 2026, эфир PBS в начале 2027",
+      "event_key": "frontline-one-in-a-million-youtube-before-pbs-broadcast-us-2026-12-01",
+      "date_iso": "2026-11-23",
+      "first_published_at": "2026-11-23",
+      "date_precision": "day",
+      "selected_because": "До окна (Deadline от 23 ноября), но релиз 1 декабря и новая схема дистрибуции делают историю актуальной; в журнале не освещалась. Открыта синдикация Deadline на Yahoo, сайт Deadline не открывался.",
+      "image_url": "https://media.zenfs.com/en/deadline.com/93547cce5896479422aad02be009be44.png",
+      "image_credit": "Постер фильма One in a Million, Frontline Features / BBC Storyville (через Deadline/Yahoo)",
+      "image_page": "https://www.yahoo.com/entertainment/tv/articles/frontline-premiere-one-million-youtube-160000904.html",
+      "video_url": "https://www.youtube.com/watch?v=cvG3aJCfcdY",
+      "sources": [
+        {
+          "label": "Deadline (через Yahoo): Frontline to premiere One in a Million on YouTube",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/frontline-premiere-one-million-youtube-160000904.html",
+          "primary": true,
+          "evidence": "first time the series has released a feature documentary on YouTube before its broadcast"
+        },
+        {
+          "label": "Nonfics: This Week In Documentary",
+          "url": "https://nonfics.com/p/week-in-documentary-112726",
+          "primary": false,
+          "evidence": "Free on Frontline's YouTube channel from Dec 1."
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": false,
+      "id": "n261130-36",
+      "issue": "i2026-11-30",
+      "order": 36,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781441+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/94d4faa0368a9791994c.png",
+        "source_url": "https://media.zenfs.com/en/deadline.com/93547cce5896479422aad02be009be44.png",
+        "alt": "Frontline впервые отдаёт полнометражку YouTube раньше эфира: десять лет жизни Исраа бесплатно с 1 декабря",
+        "credit": "Постер фильма One in a Million, Frontline Features / BBC Storyville (через Deadline/Yahoo)",
+        "link": "https://www.yahoo.com/entertainment/tv/articles/frontline-premiere-one-million-youtube-160000904.html",
+        "caption": "Постер фильма One in a Million, Frontline Features / BBC Storyville (через Deadline/Yahoo)",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": {
+        "label": "Видео проекта",
+        "url": "https://www.youtube.com/watch?v=cvG3aJCfcdY"
+      },
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110114+03:00"
+      }
+    },
+    {
+      "title": "ABEMA × NJPW",
+      "headline": "ABEMA открыла канал NJPW с Тайным архивом: 850 иен в месяц и бесплатный 24-часовой эфир",
+      "cover_word": "NJPW на ABEMA",
+      "dek": "С 26 ноября в ABEMA работает подписка на трансляции New Japan и бесплатный круглосуточный канал.",
+      "what": "ABEMA запустила 26 ноября 2026 года в 12:00 план «ABEMA de 新日本プロレスワールド»: подписку на трансляции New Japan Pro-Wrestling. Одновременно открылся бесплатный круглосуточный «Канал новой японской борьбы» с G1 CLIMAX и WORLD TAG LEAGUE. Релиз вышел 27 ноября. Подписка стоит 850 иен в месяц до 31 марта 2027 года, потом 980. В цену включён прямой показ «WRESTLE KINGDOM 21» из Токио-Доума 4 января 2027 года.",
+      "mechanics": "Подписчики получают прямые эфиры событий NJPW World и архив за последние три года (2024–2026); с 1 апреля 2027 года архив расширят до пяти лет. Платные PPV и оригинальные эфиры NJPW World в план не входят, часть матчей недоступна из-за прав. Бесплатный канал с 10 декабря по 3 января ежедневно показывает прошлые «1.4 WRESTLE KINGDOM» с 2007 года, но сам Токио-Дом на нём не идёт. Вокруг запуска собрана кампания «熱狂！ABEMA新日本プロレス祭», подробности дальнейших этапов не раскрыты. Оплата картой, PayPay или через магазины приложений.",
+      "why": "Лига отдаёт платформе не только платные эфиры, но и бесплатную витрину из архива перед главным шоу года. Это пример воронки от free-канала к подписке в японском спорте.",
+      "country": "Япония",
+      "status": "Запущено 26 ноября 2026, ближайший пик 4 января 2027",
+      "event_key": "abema-njpw-world-plan-free-channel-launch-japan-2026-11-26",
+      "date_iso": "2026-11-26",
+      "first_published_at": "2026-11-27",
+      "date_precision": "day",
+      "selected_because": "Не освещалось в журнале. Запуск 26 ноября и релиз 27 ноября внутри окна. Актуально из-за подготовки к Tokyo Dome 4 января. Релиз ABEMA открыт полностью; каналы эфира не смотрел.",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/64643/4327/64643-4327-6bca13a41aac321fa1d61972e8b6055e-1920x1080.jpg",
+      "image_credit": "© AbemaTV, Inc.",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000004327.000064643.html",
+      "video_url": "https://abema.tv/now-on-air/njpw",
+      "sources": [
+        {
+          "label": "PR TIMES (ABEMA): ABEMA de 新日本プロレスワールド 提供開始",
+          "url": "https://prtimes.jp/main/html/rd/p/000004327.000064643.html",
+          "primary": true,
+          "evidence": "「ABEMA de 新日本プロレスワールド」を2026年11月26日（木）より提供開始"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": false,
+      "id": "n261130-37",
+      "issue": "i2026-11-30",
+      "order": 37,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781492+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/5e6cd31c8dc3ded08461.jpg",
+        "source_url": "https://prcdn.freetls.fastly.net/release_image/64643/4327/64643-4327-6bca13a41aac321fa1d61972e8b6055e-1920x1080.jpg",
+        "alt": "ABEMA открыла канал NJPW с Тайным архивом: 850 иен в месяц и бесплатный 24-часовой эфир",
+        "credit": "© AbemaTV, Inc.",
+        "link": "https://prtimes.jp/main/html/rd/p/000004327.000064643.html",
+        "caption": "© AbemaTV, Inc.",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": {
+        "label": "Видео проекта",
+        "url": "https://abema.tv/now-on-air/njpw"
+      },
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110158+03:00"
+      }
+    },
+    {
+      "title": "Disney+ × Bundesliga",
+      "headline": "Disney+ получил от RTL клипы всех матчей Бундеслиги: старт 8 января без доплаты",
+      "cover_word": "Бундеслига на Disney+",
+      "dek": "Первое участие Disney в национальных правах Бундеслиги: сублицензия до июня 2029 года.",
+      "what": "Disney+ и RTL Deutschland договорились о сублицензии на видеоролики-выжимки матчей Бундеслиги и 2. Бундеслиги. Пресс-релиз Disney+ вышел 24 ноября 2026 года. Клипы появятся 8 января 2027 года в разделе ESPN на Disney+ в Германии, Австрии, Швейцарии и Лихтенштейне, сразу после финального свистка. Включены и стыковые матчи. Доступ входит в обычную подписку без доплаты.",
+      "mechanics": "Речь о пакете M, который RTL купила на тендере на сезоны 2025/26–2028/29. Сублицензия действует с 1 января 2027 по 30 июня 2029 года. RTL объясняет передачу тем, что права дублируются после покупки Sky. У RTL+ остаются по 90 секунд на матч по запросу, а прямые трансляции сделка не затрагивает. Цену стороны не раскрыли. Для Disney это первый опыт с национальными медиаправами Бундеслиги.",
+      "why": "Стриминг строит спортивный раздел из коротких клипов, а не из прямого эфира. Для вещателя сублицензия превращает дублирующиеся права в доход.",
+      "country": "Германия",
+      "status": "Объявлено 24 ноября 2026, старт 8 января 2027",
+      "event_key": "disney-plus-rtl-deutschland-bundesliga-highlights-sublicense-dach-2026-11-24",
+      "date_iso": "2026-11-24",
+      "first_published_at": "2026-11-24",
+      "date_precision": "day",
+      "selected_because": "Найдено поздно, релиз за три дня до окна; не освещалось. Попало в обзор Sports Broadcasting News 27 ноября. Дата сохранена настоящая, это поздний пропуск.",
+      "image_url": "",
+      "image_credit": "",
+      "image_page": "https://www.presseportal.de/pm/183988/6396924",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "Presseportal (Disney+): Sublizenz für non-lineare Bundesliga-Highlights",
+          "url": "https://www.presseportal.de/pm/183988/6396924",
+          "primary": true,
+          "evidence": "ab 8.1. Highlight-Clips aller Spiele der Bundesliga und 2. Bundesliga unter ESPN auf Disney+"
+        },
+        {
+          "label": "SVG Europe: Disney and RTL Deutschland agree sublicensing deal",
+          "url": "https://www.svgeurope.org/blog/headlines/disney-and-rtl-deutschland-agree-sublicensing-deal-for-bundesliga-highlights-on-espn-on-disney/",
+          "primary": false,
+          "evidence": "highlights of every Bundesliga and Bundesliga 2 match"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": false,
+      "id": "n261130-38",
+      "issue": "i2026-11-30",
+      "order": 38,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781559+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-484ffde8ef91baf93b0b.svg",
+        "source_url": "",
+        "alt": "Disney+ получил от RTL клипы всех матчей Бундеслиги: старт 8 января без доплаты",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110204+03:00"
+      }
+    },
+    {
+      "title": "Survivor Series: WarGames",
+      "headline": "ESPN провёл Survivor Series в приложении, а креаторы из Хьюстона вели закулисье в соцсетях",
+      "cover_word": "WWE в приложении ESPN",
+      "dek": "Шоу 28 ноября шло только в ESPN App; рядом ESPN Social собрал контент с авторами GameRoomTheater и Sketch.",
+      "what": "WWE Survivor Series: WarGames прошёл в субботу 28 ноября 2026 года в Хьюстоне и шёл в США только в приложении ESPN по плану ESPN Unlimited. С 16:00 до 18:00 по восточному времени работал предэфир Countdown, потом пост-шоу. В четверг на ESPN2 вышел 30-минутный спецвыпуск. В карте: два WarGames (The Bloodline против The 946 и команда Шарлотт Флэр против Fatal Influence), матч США против Мексики и чемпионский бой Лив Морган с Бекки Линч. Ожидались The Rock и Джон Сина. По данным ESPN.com, мужской WarGames выиграл Bloodline, женский команда Флэр.",
+      "mechanics": "Неделя вокруг события собрана по студийным шоу ESPN: гости WWE были в SportsCenter, First Take и The Rich Eisen Show, включая испаноязычные программы. Отдельная часть: ESPN Social делал оригинальные материалы с каналом GameRoomTheater и хьюстонским креатором Sketch, снимал реакции из города и закрыл вечер плашкой «Момент ночи». Среди заявленных роликов: «The Art of the 619» о Рее Мистерио и материал о Романе Рейнсе. Вне США шоу шло на Netflix и SuperSport; предэфир на YouTube.",
+      "why": "Спортивная лига превращается в телепрограмму канала: событие обложено студийным эфиром и креаторами, а не только трансляцией. Это второй такой цикл ESPN после Crown Jewel.",
+      "country": "США",
+      "status": "Состоялось 28 ноября 2026",
+      "event_key": "espn-wwe-survivor-series-wargames-app-creators-coverage-us-2026-11-28",
+      "date_iso": "2026-11-28",
+      "first_published_at": "2026-11-24",
+      "date_precision": "day",
+      "selected_because": "Выходные: состоявшееся событие. План покрытия опубликован 24 ноября, показ прошёл 28-го. Crown Jewel уже был в журнале, это новый выпуск цикла. Фактические итоги по ESPN.com из поиска, страницу итогов не открывал.",
+      "image_url": "",
+      "image_credit": "ESPN Press Room / WWE",
+      "image_page": "https://espnpressroom.com/press-release/wwe-survivor-series-wargames-streams-saturday-nov-28-exclusively-on-the-espn-app-with-espn-unlimited-plan/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "ESPN Press Room: WWE Survivor Series: WarGames streams Saturday, Nov. 28",
+          "url": "https://espnpressroom.com/press-release/wwe-survivor-series-wargames-streams-saturday-nov-28-exclusively-on-the-espn-app-with-espn-unlimited-plan/",
+          "primary": true,
+          "evidence": "One of WWE's most anticipated events of the year"
+        },
+        {
+          "label": "Pro Wrestling Dot Net: ESPN touts its Survivor Series coverage",
+          "url": "https://prowrestling.net/site/2026/11/24/espn-touts-its-wwe-survivor-series-wargames-coverage/",
+          "primary": false,
+          "evidence": "ESPN will debut a 30-minute WWE Survivor Series: WarGames Special"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": false,
+      "id": "n261130-39",
+      "issue": "i2026-11-30",
+      "order": 39,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.781776+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-ee05b88fedaf00b5ecc5.svg",
+        "source_url": "",
+        "alt": "ESPN провёл Survivor Series в приложении, а креаторы из Хьюстона вели закулисье в соцсетях",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110256+03:00"
+      }
+    },
+    {
+      "title": "Invictus Games Birmingham 2027",
+      "headline": "ITV купил Игры Непокорённых 2027: церемонии ведут Элисон Хаммонд и Аде Адепитан",
+      "cover_word": "Игры Непокорённых на ITV",
+      "dek": "Эксклюзивный бесплатный показ с 10 по 17 июля, хостовую картинку сделает Livewire Pictures.",
+      "what": "ITV стал эксклюзивным британским вещателем Invictus Games Birmingham 2027. Объявление прозвучало 20 ноября 2026 года в «This Morning» с принцем Гарри, а SVG Europe описал сделку 23 ноября. Эфир бесплатный: открытие 10 июля, закрытие 17 июля, ежедневные программы с итогами и контент на ITVX, YouTube и в соцсетях. Церемонии ведут Элисон Хаммонд и паралимпиец Аде Адепитан. Соревнуются около 550 спортсменов из 26 стран в 12 адаптивных видах, ожидают около 30 тысяч зрителей в день.",
+      "mechanics": "Главную трансляцию всех 12 видов и церемоний для мирового показа снимет Livewire Pictures. Вещание разведено по каналам: ITV, ITVX и YouTube ITV, а эксклюзивные материалы пойдут в соцсети. Директор по развлечениям ITV Кэти Роклифф объяснила выбор ведущих тем, что событие для широкой аудитории. 23 ноября объявлен главный спонсор Amazon, это из поиска и страницей источника не проверено. Бюджеты и условия прав не раскрыты.",
+      "why": "Спортивное событие продают как семейное телешоу: ведущие из развлечений, ежедневный формат и YouTube-часть, а не только трансляции стартов.",
+      "country": "Великобритания",
+      "status": "Права закреплены, Игры 10–17 июля 2027",
+      "event_key": "itv-invictus-games-birmingham-2027-exclusive-uk-rights-hosts-2026-11-20",
+      "date_iso": "2026-11-20",
+      "first_published_at": "2026-11-20",
+      "date_precision": "day",
+      "selected_because": "Найдено поздно: анонс 20 ноября, до окна; не освещалось. Попало в обзор 27 ноября. Страница ITV не открывалась (таймаут), поэтому основа — отраслевое издание SVG Europe от 23 ноября; дату 20 ноября подтверждает только поиск.",
+      "image_url": "https://www.svgeurope.org/wp-content/blogs.dir/17/files/2026/11/image_0.png",
+      "image_credit": "SVG Europe / ITV (изображение не проверено на содержание)",
+      "image_page": "https://www.svgeurope.org/blog/headlines/itv-announced-as-exclusive-uk-broadcaster-of-the-invictus-games-birmingham-2027/",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "SVG Europe: ITV announced as exclusive UK broadcaster of the Invictus Games Birmingham 2027",
+          "url": "https://www.svgeurope.org/blog/headlines/itv-announced-as-exclusive-uk-broadcaster-of-the-invictus-games-birmingham-2027/",
+          "primary": true,
+          "evidence": "free-to-air across ITV, ITVX, and ITV YouTube"
+        },
+        {
+          "label": "ITV Press Centre (не открылась)",
+          "url": "https://www.itv.com/presscentre/media-releases/itv-announced-exclusive-uk-broadcaster-invictus-games-birmingham-2027",
+          "primary": false,
+          "evidence": "ITV announced as Exclusive UK Broadcaster of the Invictus Games Birmingham 2027"
+        }
+      ],
+      "rubric": "sport",
+      "direction_only": false,
+      "id": "n261130-40",
+      "issue": "i2026-11-30",
+      "order": 40,
+      "lead": false,
+      "discovered_at": "2026-11-29T21:38:45.782223+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/0079b8fc2e948b2f85e7.png",
+        "source_url": "https://www.svgeurope.org/wp-content/blogs.dir/17/files/2026/11/image_0.png",
+        "alt": "ITV купил Игры Непокорённых 2027: церемонии ведут Элисон Хаммонд и Аде Адепитан",
+        "credit": "SVG Europe / ITV (изображение не проверено на содержание)",
+        "link": "https://www.svgeurope.org/blog/headlines/itv-announced-as-exclusive-uk-broadcaster-of-the-invictus-games-birmingham-2027/",
+        "caption": "SVG Europe / ITV (изображение не проверено на содержание)",
+        "illustration": false,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.110303+03:00"
+      }
+    },
+    {
+      "title": "Another Zone: ABEMA запускает розыгрыши в параллельном мире",
+      "headline": "ABEMA отправляет звёзд в «параллельный мир» розыгрышей: 8 выпусков с 30 ноября",
+      "cover_word": "Розыгрыш в параллельном мире",
+      "dek": "Премьера «Another Zone» 30 ноября в 22:00 по Токио. Знаменитости попадают в четыре мира, где всё почти как в жизни, но чуть не так.",
+      "what": "ABEMA запускает восьмисерийное шоу «Another Zone ~Welcome to Lilith's World~», которое сама платформа называет «розыгрышем в духе исэкай». Ведущие: Май Сирайси и дуэт Sissonne. Первые две серии выйдут вместе 30 ноября в 22:00 по Токио, дальше выпуски идут по понедельникам.\n\nПроводница Лилит уводит гостей в параллельный мир, похожий на настоящий, но с особыми правилами. В релизе описаны четыре мира: поклонения рамэну, «доброты», где с гостями обращаются как с детьми, и мир, где время течёт быстрее. Участники реагируют на происходящее, а гости в студии комментируют записанные сюжеты. Например, в рамэн-мире участвуют Ёко Сёдзи и Харука Ямасита из Hinatazaka46, а в мире «доброты» участвует Такахиро Огата из Panther.\n\nГенеральный режиссёр Юки Хиоки раньше делал шоу «裏垢ウララカ». Релиз прямо не говорит, что участники не знают о подвохе, хотя слово «ドッキリ» это подразумевает. Видео и полная механика правил в релизе не раскрыты.",
+      "mechanics": "Каждый сюжет строится как игровой мир с собственным правилом: рамэн как культ, обязательная доброта, обращение как с детьми, ускоренное время. Участник проживает это вживую, а студия реагирует на запись. Формат объединяет розыгрыш и студийное обсуждение.",
+      "why": "Редкий пример розыгрыша, у которого есть собственная вселенная с проводницей и миром-правилом, а не разовая подстава. Платформа делает ставку на сериальную подачу: 8 выпусков и двойной старт.",
+      "country": "Япония",
+      "status": "Премьера 30 ноября 2026, 22:00 JST; релиз опубликован до премьеры.",
+      "event_key": "abema-another-zone-lilith-isekai-prank-show-premiere-japan-2026-11-30",
+      "date_iso": "2026-11-30",
+      "first_published_at": "2026-11 (дата публикации релиза PR TIMES не подтверждена)",
+      "date_precision": "day",
+      "selected_because": "Сегодня день премьеры. Событие ещё не освещалось в журнале. Это конкретный игровой формат с продуманным устройством, а не перечень артистов.",
+      "image_url": "",
+      "image_credit": "Иллюстрация Fresh Juice по мотивам новости",
+      "image_page": "https://prtimes.jp/main/html/rd/p/000004287.000064643.html",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "PR TIMES / ABEMA: пресс-релиз Another Zone",
+          "url": "https://prtimes.jp/main/html/rd/p/000004287.000064643.html",
+          "primary": true,
+          "evidence": "異世界転生ドッキリ番組、11月30日(月)夜10時より放送"
+        },
+        {
+          "label": "CyberAgent: новость о шоу",
+          "url": "https://www.cyberagent.co.jp/news/detail/id=34029",
+          "primary": false,
+          "evidence": "白石麻衣&シソンヌがMCを務める新番組"
+        }
+      ],
+      "rubric": "unscripted",
+      "direction_only": false,
+      "id": "n261130-41",
+      "issue": "i2026-11-30",
+      "order": 41,
+      "lead": false,
+      "discovered_at": "2026-11-30T07:47:31.111020+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-43706325f7340a6388b1.svg",
+        "source_url": "",
+        "alt": "ABEMA отправляет звёзд в «параллельный мир» розыгрышей: 8 выпусков с 30 ноября",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.112044+03:00"
+      }
+    },
+    {
+      "title": "Breaking Spencer Matthews: Disney+ назначил премьеру",
+      "headline": "Disney+ назначил на 4 декабря документалку о семи Ironman на семи континентах за 21 день",
+      "cover_word": "Семь Ironman за 21 день",
+      "dek": "Фильм Whisper для Hulu и Disney+ показывает челлендж Спенсера Мэттьюза через тему зависимости и потери брата. Трейлер вышел 27–29 ноября.",
+      "what": "Disney+ объявил, что документальный фильм «Breaking Spencer Matthews» выйдет 4 декабря. Это оригинал Hulu, заказанный в Великобритании. Телеведущий Спенсер Мэттьюз за 21 день проходит семь дистанций Ironman на семи континентах: каждая включает 2,4 мили заплыва, 112 миль велосипеда и марафон.\n\nПродюсер фильма — Whisper. Режиссёр в пресс-релизе не назван. Рядом с героем весь путь проходит друг и проводник Крис Тейлор. По описанию, физический вызов рассказан вместе с темой мужского психического здоровья: идентичность, алкоголь, горе по брату, погибшему на Эвересте. Мэттьюз также возвращается к своей репутации из реалити-шоу.\n\nДата и трейлер появились около 27 ноября. Проект впервые анонсировали в августе под рабочим названием без даты. Трейлера в тексте релиза нет, ссылка на него в проверенных страницах не найдена. Как именно выстроены интервью и архив, из открытых материалов не видно.",
+      "mechanics": "Структура выстроена вокруг маршрута из семи стартов с одним постоянным спутником в кадре. Спортивный вызов служит рамкой для личных тем героя.",
+      "why": "Британская документалка на международной площадке Disney+ с героем, который сам разбирает свой образ из реалити. Подходит как пример спорт-челленджа с личной драматургией.",
+      "country": "Великобритания / США",
+      "status": "Анонс даты и трейлер; премьера 4 декабря 2026.",
+      "event_key": "disney-plus-breaking-spencer-matthews-whisper-premiere-date-uk-us-2026-11-27",
+      "date_iso": "2026-11-27",
+      "first_published_at": "2026-11-27 (по данным Realscreen в поиске); первый анонс проекта: август 2026",
+      "date_precision": "day",
+      "selected_because": "Трейлер вышел 29 ноября, до премьеры неделя. Событие найдено поздно, окно не расширялось молча. Это ранее не освещённая история.",
+      "image_url": "",
+      "image_credit": "Иллюстрация Fresh Juice по мотивам новости",
+      "image_page": "https://www.tvzoneuk.com/post/pr-breakingspencermatthews-disney",
+      "video_url": "",
+      "sources": [
+        {
+          "label": "TVZoneUK: пресс-релиз Disney+",
+          "url": "https://www.tvzoneuk.com/post/pr-breakingspencermatthews-disney",
+          "primary": true,
+          "evidence": "Lands on Disney+ on 4 December; produced by Whisper"
+        },
+        {
+          "label": "Realscreen: Disney+ sets premiere",
+          "url": "https://realscreen.com/2026/11/27/disney-sets-premiere-for-spencer-matthews-led-feature-doc/",
+          "primary": false,
+          "evidence": "Страница вернула 403, использована только как подтверждение даты в поиске"
+        }
+      ],
+      "rubric": "doc",
+      "direction_only": true,
+      "id": "n261130-42",
+      "issue": "i2026-11-30",
+      "order": 42,
+      "lead": false,
+      "discovered_at": "2026-11-30T07:47:31.112110+03:00",
+      "delivery_status": "draft_not_sent",
+      "image": {
+        "url": "img/2026-11-30/ill-70e616949d30d623dc22.svg",
+        "source_url": "",
+        "alt": "Disney+ назначил на 4 декабря документалку о семи Ironman на семи континентах за 21 день",
+        "credit": "Fresh Juice",
+        "link": "",
+        "caption": "Иллюстрация Fresh Juice по мотивам новости",
+        "illustration": true,
+        "fit": "cover"
+      },
+      "video": null,
+      "verification": {
+        "status": "source_read_and_editorial_audit",
+        "checked_at": "2026-11-30T07:47:31.112451+03:00"
+      }
+    }
+  ]
+}
