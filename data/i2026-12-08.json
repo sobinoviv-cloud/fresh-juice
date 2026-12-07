@@ -1,21 +1,21 @@
 {
  "issue": {
-  "id": "i2026-12-07",
-  "date": "2026-12-07",
+  "id": "i2026-12-08",
+  "date": "2026-12-08",
   "mode": "daily",
-  "chip": "07.12",
-  "count": 38,
-  "lead_id": "n261207-01",
+  "chip": "08.12",
+  "count": 44,
+  "lead_id": "n261208-01",
   "period_start": "2026-11-30T21:00:02.515348+03:00",
   "period_end": "2026-12-07T07:45:02.410864+03:00",
-  "generated_at": "2026-12-07T22:08:40.658305+03:00",
+  "generated_at": "2026-12-07T22:11:38.275288+03:00",
   "period_label": "30.11 — 06.12",
   "intro": "",
-  "coverage_note": "Пересборка недельного выпуска 07.12: отобрано 38 историй из 85 за неделю (черновик 03.12, выпуск 01.12, выпуск 07.12 и две новые Non-scripted).",
+  "coverage_note": "Выпуск 1 за неделю 30 ноября — 6 декабря: 44 истории, ТВ усилено (Scripted 8, Non-scripted 9).",
   "agenda": [],
   "rubric_counts": {
-   "scripted": 5,
-   "unscripted": 6,
+   "scripted": 8,
+   "unscripted": 9,
    "doc": 5,
    "digital": 5,
    "branded": 5,
@@ -55,21 +55,21 @@
    ],
    "rubric": "unscripted",
    "direction_only": false,
-   "id": "n261207-01",
-   "issue": "i2026-12-07",
+   "id": "n261208-01",
+   "issue": "i2026-12-08",
    "order": 1,
    "lead": true,
    "discovered_at": "2026-12-06T21:27:52.234634+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/3092800ee2fed3254421.webp",
+    "url": "img/2026-12-08/3092800ee2fed3254421.webp",
     "alt": "Banijay купила формат, где бывшие пары выигрывают, покинув остров досрочно",
     "credit": "TF1 / TFX via Señal News",
     "caption": "TF1 / TFX via Señal News",
     "link": "https://senalnews.com/en/content/excape-island-stuck-with-your-ex-secures-second-season-after-record-launch-on-tf1/amp",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/3092800ee2fed3254421-640.webp"
+    "small": "img/2026-12-08/3092800ee2fed3254421-640.webp"
    },
    "video": null,
    "verification": {
@@ -112,14 +112,14 @@
    ],
    "rubric": "scripted",
    "direction_only": false,
-   "id": "n261207-02",
-   "issue": "i2026-12-07",
+   "id": "n261208-02",
+   "issue": "i2026-12-08",
    "order": 2,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.236286+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/61c50410024ed751ebfb.webp",
+    "url": "img/2026-12-08/61c50410024ed751ebfb.webp",
     "source_url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Vought-Rising-full-trailer-featured.jpg",
     "alt": "Приквел «Пацанов» Vought Rising получил дату 3 марта 2027 и трейлер с Ацклзом",
     "credit": "Prime Video / Sony Pictures Television via Comics Beat",
@@ -127,7 +127,7 @@
     "caption": "Prime Video / Sony Pictures Television via Comics Beat",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/61c50410024ed751ebfb-640.webp"
+    "small": "img/2026-12-08/61c50410024ed751ebfb-640.webp"
    },
    "video": null,
    "verification": {
@@ -164,14 +164,14 @@
    ],
    "rubric": "scripted",
    "direction_only": false,
-   "id": "n261207-03",
-   "issue": "i2026-12-07",
+   "id": "n261208-03",
+   "issue": "i2026-12-08",
    "order": 3,
    "lead": false,
    "discovered_at": "2026-12-07T07:47:11.506713+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/20010a72f3af65a7f878.webp",
+    "url": "img/2026-12-08/20010a72f3af65a7f878.webp",
     "source_url": "https://s.yimg.com/lo/mysterio/api/998165bb2d7d059d9863e05d1ad2bea16bcbf272da2b083eedefad7befa81220/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F1cdf465d6c5a5891c263af7ddf8d4446.jpg",
     "alt": "Netflix снял романтическую драму «Shiver» на самой Антарктиде",
     "credit": "Netflix",
@@ -179,7 +179,7 @@
     "caption": "Netflix",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/20010a72f3af65a7f878-640.webp"
+    "small": "img/2026-12-08/20010a72f3af65a7f878-640.webp"
    },
    "video": null,
    "verification": {
@@ -216,14 +216,14 @@
    ],
    "rubric": "scripted",
    "direction_only": false,
-   "id": "n261207-04",
-   "issue": "i2026-12-07",
+   "id": "n261208-04",
+   "issue": "i2026-12-08",
    "order": 4,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.463496+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/fe8fa3b4ef6899ec70d2.webp",
+    "url": "img/2026-12-08/fe8fa3b4ef6899ec70d2.webp",
     "source_url": "https://static1.ozap.com/uploads/cb/02/6b/12/5132e1e601977113-1200x630-1.jpg",
     "alt": "Фредерик Лопес десять лет пробивал фильм и доверил главную роль человеку, потерявшему обе руки",
     "credit": "Ozap (интервью Фредерика Лопеса)",
@@ -231,7 +231,7 @@
     "caption": "Ozap (интервью Фредерика Лопеса)",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/fe8fa3b4ef6899ec70d2-640.webp"
+    "small": "img/2026-12-08/fe8fa3b4ef6899ec70d2-640.webp"
    },
    "video": null,
    "verification": {
@@ -274,14 +274,14 @@
    ],
    "rubric": "scripted",
    "direction_only": false,
-   "id": "n261207-05",
-   "issue": "i2026-12-07",
+   "id": "n261208-05",
+   "issue": "i2026-12-08",
    "order": 5,
    "lead": false,
    "discovered_at": "2026-12-03T07:48:25.019872+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/2af5c12dcbeb4d41d5f6.webp",
+    "url": "img/2026-12-08/2af5c12dcbeb4d41d5f6.webp",
     "source_url": "https://s.yimg.com/lo/mysterio/api/1c25ab90f502891cc7b17ce6b2b43ed2535d567b5b5af25d21a3f496ef7f399f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F2797a29729ecf16fb53b2cfb8a1e7cb7.jpg",
     "alt": "«Абботт» снял 100-ю серию в Disneyland за четыре дня, превратив толпу в фон",
     "credit": "Variety (копия на Yahoo): съёмка в Disneyland",
@@ -289,7 +289,7 @@
     "caption": "Variety (копия на Yahoo): съёмка в Disneyland",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/2af5c12dcbeb4d41d5f6-640.webp"
+    "small": "img/2026-12-08/2af5c12dcbeb4d41d5f6-640.webp"
    },
    "video": null,
    "verification": {
@@ -338,14 +338,14 @@
    ],
    "rubric": "scripted",
    "direction_only": false,
-   "id": "n261207-06",
-   "issue": "i2026-12-07",
+   "id": "n261208-06",
+   "issue": "i2026-12-08",
    "order": 6,
    "lead": false,
    "discovered_at": "2026-11-30T21:47:43.763153+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/a4d400fec44b3ba10628.webp",
+    "url": "img/2026-12-08/a4d400fec44b3ba10628.webp",
     "source_url": "https://cdn.c21media.net/wp-content/uploads/2026/11/chefs-kiss-l-r-destiny-viva-joelle-rae-credit-witchery-pictures-and-frederick-wilkinson.jpg",
     "alt": "BBC впервые купил вертикальный сериал: 31 серия по две минуты, повар и убийство",
     "credit": "Witchery Pictures / Frederick Wilkinson",
@@ -353,12 +353,186 @@
     "caption": "Witchery Pictures / Frederick Wilkinson",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/a4d400fec44b3ba10628-640.webp"
+    "small": "img/2026-12-08/a4d400fec44b3ba10628-640.webp"
    },
    "video": null,
    "verification": {
     "status": "source_read_and_editorial_audit",
     "checked_at": "2026-11-30T21:47:43.763181+03:00"
+   }
+  },
+  {
+   "title": "Furnace Town: BBC начал съёмки криминальной драмы о Порт-Талботе 1971 года",
+   "headline": "BBC снимает «Furnace Town»: тайна под сталелитейным Порт-Талботом 1971 года",
+   "cover_word": "Тайна стального города",
+   "dek": "Шесть серий по сценарию автора Kin снимает Гарет Эванс, режиссёр «Рейда».",
+   "what": "BBC начал съёмки шестисерийной криминальной драмы с рабочим названием Furnace Town. Действие происходит в 1971 году в Порт-Талботе, в тени сталелитейного завода. Страшная находка грозит раскрыть секреты, на которых держался криминальный порядок города. Автор и создатель — Питер Маккенна (Kin, Hidden Assets). Главную роль ведёт Том Каллен, рядом Кристофер Экклстон, Лори Дэвидсон, Лейса Гвенллиан и Ричард Харрингтон. Режиссёр и исполнительный продюсер — Гарет Эванс, известный по «Рейду» и Gangs of London. Более поздние серии поставят Гарет Брин и Тесса Хоффе, сценарную команду дополняют Фиона Серес и Либби Адам.",
+   "mechanics": "Ключевая находка — сочетание уэльской бытовой драмы 1970-х и режиссёра, пришедшего из экшена. Съёмки идут в самом Порт-Талботе и по югу Уэльса. Производит валлийская Severn Screen (Mr Burton, Steeltown Murders) совместно с Banijay Rights, часть денег дал Creative Wales. Показ запланирован на BBC iPlayer, BBC One и BBC One Wales. Дата выхода в первоисточнике не названа, название рабочее. Как Эванс будет решать драку и погоню в историческом реализме, пока не известно: готовых кадров нет.",
+   "why": "Интересный сигнал для сценарных команд: региональный криминал строится вокруг конкретного завода и города, а постановку отдают мастеру экшена.",
+   "country": "Великобритания",
+   "status": "съёмки начались, дата выхода не объявлена",
+   "event_key": "bbc-severn-screen-furnace-town-port-talbot-1971-filming-uk-2026-12-04",
+   "date_iso": "2026-12-04",
+   "first_published_at": "2026-12-04",
+   "date_precision": "day",
+   "selected_because": "Свежий старт съёмок с конкретным производственным решением (режиссёр экшена в валлийской драме 1971 года); не освещался в журнале.",
+   "image_url": "https://nation.cymru/wp-content/uploads/2026/12/Furnace-Town.jpg",
+   "image_credit": "Nation.Cymru: Star cast for new crime drama set in Wales in the 1970s",
+   "image_page": "https://nation.cymru/culture/star-cast-for-gripping-new-crime-drama-set-in-wales-in-the-1970s/",
+   "video_url": "",
+   "sources": [
+    {
+     "label": "C21 Media: BBC starts shooting 1970s-set Welsh drama",
+     "url": "https://www.c21media.net/news/bbc-starts-shooting-1970s-set-welsh-drama-made-by-severn-screen",
+     "primary": true,
+     "evidence": "BBC has started filming on a 1970s-set Welsh drama from writer-creator Peter McKenna"
+    },
+    {
+     "label": "Nation.Cymru: Star cast for new crime drama set in Wales in the 1970s",
+     "url": "https://nation.cymru/culture/star-cast-for-gripping-new-crime-drama-set-in-wales-in-the-1970s/",
+     "primary": false,
+     "evidence": "Furnace Town cast announcement"
+    }
+   ],
+   "rubric": "scripted",
+   "direction_only": false,
+   "id": "n261208-07",
+   "issue": "i2026-12-08",
+   "order": 7,
+   "lead": false,
+   "discovered_at": "2026-12-06T21:27:52.236217+03:00",
+   "delivery_status": "draft_not_sent",
+   "image": {
+    "url": "img/2026-12-08/9da9afa19838e68f1183.webp",
+    "source_url": "https://nation.cymru/wp-content/uploads/2026/12/Furnace-Town.jpg",
+    "alt": "BBC снимает «Furnace Town»: тайна под сталелитейным Порт-Талботом 1971 года",
+    "credit": "Nation.Cymru: Star cast for new crime drama set in Wales in the 1970s",
+    "link": "https://nation.cymru/culture/star-cast-for-gripping-new-crime-drama-set-in-wales-in-the-1970s/",
+    "caption": "Nation.Cymru: Star cast for new crime drama set in Wales in the 1970s",
+    "illustration": false,
+    "fit": "cover",
+    "small": "img/2026-12-08/9da9afa19838e68f1183-640.webp"
+   },
+   "video": null,
+   "verification": {
+    "status": "source_read_and_editorial_audit",
+    "checked_at": "2026-12-07T07:47:11.506527+03:00"
+   }
+  },
+  {
+   "title": "Pride and Prejudice Netflix: Алдертон объяснила, чем её Остин отличается от книги",
+   "headline": "Алдертон дописала для «Гордости и предубеждения» один разговор миссис Беннет с Лиззи",
+   "cover_word": "Остин по-новому",
+   "dek": "Шесть серий Netflix оживляют бегство Лидии и строят ставки брака на страхе за дочерей.",
+   "what": "Создательница шестисерийной «Гордости и предубеждения» Netflix Долли Алдертон рассказала TheWrap о конкретных драматургических решениях. Миссис Беннет остаётся сватьей и карьеристкой, но её поведение объяснено страхом за будущее дочерей; роль писали с расчётом на Оливию Колман. История Лидии в Брайтоне показана, а не пересказана письмами, и Алдертон называет Лидию невольным «купидоном» Дарси и Лиззи.",
+   "mechanics": "Шесть часов выбраны потому, что роман с большим числом второстепенных героев не помещается в фильм. Главная выдумка — финальный разговор миссис Беннет и Лиззи с благословением; Алдертон называет его единственным отступлением от книги. В сцене признания актёр Джек Лоуден предложил, чтобы Дарси хвалил саму Лиззи, а не только то, как она изменила его. Фраза «Elizabeth, I would not alter a single thing about you» построена с оглядкой на «Дневник Бриджит Джонс». Диалоги в основном взяты у Остин. Режиссёр — Эйрос Лин. Сериал вышел 3 декабря 2026 года.",
+   "why": "Редкий случай, когда в классической экранизации можно назвать три вставки, а не говорить «свежий взгляд».",
+   "country": "Великобритания / США",
+   "status": "вышел 3 декабря 2026",
+   "event_key": "netflix-pride-and-prejudice-alderton-adaptation-choices-interview-uk-2026-12-05",
+   "date_iso": "2026-12-05",
+   "first_published_at": "2026-12-05",
+   "date_precision": "day",
+   "selected_because": "Не пересказ завязки и не обычный ремейк: интервью с автором раскрывает конкретные драматургические изменения; сериал вышел на этой неделе.",
+   "image_url": "https://www.thewrap.com/wp-content/uploads/2026/12/pride-and-prejudice-jack-lowden-emma-corrin-netflix.png",
+   "image_credit": "Netflix / TheWrap",
+   "image_page": "https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-netflix-showrunner-dolly-alderton-interview/",
+   "video_url": "",
+   "sources": [
+    {
+     "label": "TheWrap: интервью с Долли Алдертон",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-netflix-showrunner-dolly-alderton-interview/",
+     "primary": true,
+     "evidence": "Alderton invented a closing conversation between Mrs. Bennet and Lizzy"
+    },
+    {
+     "label": "Variety: Pride and Prejudice book changes",
+     "url": "https://variety.com/2026/tv/global/pride-and-prejudice-netflix-series-book-changes-ending-explained-1236963062/",
+     "primary": false,
+     "evidence": "book changes, ending explained"
+    }
+   ],
+   "rubric": "scripted",
+   "direction_only": false,
+   "id": "n261208-08",
+   "issue": "i2026-12-08",
+   "order": 8,
+   "lead": false,
+   "discovered_at": "2026-12-06T21:27:52.236251+03:00",
+   "delivery_status": "draft_not_sent",
+   "image": {
+    "url": "img/2026-12-08/85ef83fe2c8dac1e4c13.webp",
+    "source_url": "https://www.thewrap.com/wp-content/uploads/2026/12/pride-and-prejudice-jack-lowden-emma-corrin-netflix.png",
+    "alt": "Алдертон дописала для «Гордости и предубеждения» один разговор миссис Беннет с Лиззи",
+    "credit": "Netflix / TheWrap",
+    "link": "https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-netflix-showrunner-dolly-alderton-interview/",
+    "caption": "Netflix / TheWrap",
+    "illustration": false,
+    "fit": "cover",
+    "small": "img/2026-12-08/85ef83fe2c8dac1e4c13-640.webp"
+   },
+   "video": null,
+   "verification": {
+    "status": "source_read_and_editorial_audit",
+    "checked_at": "2026-12-07T07:47:11.506567+03:00"
+   }
+  },
+  {
+   "title": "Scrubs: 200-я серия и память о Сэме Лойде",
+   "headline": "«Клиника» вернула десяток героев ради прощания с Тедом и закончила видео из самолёта",
+   "cover_word": "Прощание с Тедом",
+   "dek": "Сценаристы построили поминки вокруг второстепенного героя и закончили серию любительским видео группы The Blanks, снятым в самолёте.",
+   "what": "200-я серия возрождённой «Клиники» «My Worthless Peon» (ABC, 2 декабря) посвящена Теду Бакленду. Актёр Сэм Лойд умер в 2020 году в 56 лет. Героя хоронят заочно: в больнице Sacred Heart собираются поминки, куда возвращаются около десятка героев оригинала.",
+   "mechanics": "Проблема была в том, что Тед был правой рукой Келсо, а Кен Дженкинс не смог сняться. Шоураннер Асим Батра нашла обход: опору дали на название группы Теда «Worthless Peon» и на героя Ричарда Кинда, который олицетворяет людей, потерявшихся и невидимых для остальных. Зак Брафф говорит в интервью, что именно таким был Тед. Музыкальный выбор оставили друзьям Лойда из The Blanks: они поют на поминках песню The Beatles. Финал сделан без постановки: дрожащая запись на телефон, где оригинальный квартет поёт тему «Клиники» в самолёте, и титр «Памяти Сэма Лойда». Брафф называет сцену в столовой «очень мета»: друзья собираются на выдуманные поминки по выдуманному герою. Батра намекнула на возможные возвращения, например Ширли. Число вернувшихся у изданий расходится: Deadline пишет о примерно двадцати, пересказ говорит о дюжине. Оригинал Deadline закрыт, детали из его копии на Yahoo.",
+   "why": "Пример того, как сериал-возрождение решает этическую и драматургическую задачу: простить отсутствие актёров, не превращая память в шоу, и впустить реальный документ в вымысел.",
+   "country": "США",
+   "status": "вышла в эфир 2 декабря 2026",
+   "event_key": "scrubs-200th-episode-sam-lloyd-tribute-batra-braff-us-2026-12-02",
+   "date_iso": "2026-12-02",
+   "first_published_at": "2026-12-02",
+   "date_precision": "day",
+   "selected_because": "Серия вышла вчера, интервью создателей опубликовано ночью; тема в журнале новая.",
+   "image_url": "https://s.yimg.com/lo/mysterio/api/bf6889611c3347a8ab3ff3985f6adfd0218e095d0145262ac05c8682c68f0783/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fdc8dd1a44f3d6e1d1c2b5ddeb385a703.jpg",
+   "image_credit": "Deadline (копия на Yahoo): интервью Браффа и Батры",
+   "image_page": "https://www.yahoo.com/entertainment/tv/articles/scrubs-zach-braff-showrunner-aseem-020732158.html",
+   "video_url": "",
+   "sources": [
+    {
+     "label": "Deadline (копия на Yahoo): интервью Браффа и Батры",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/scrubs-zach-braff-showrunner-aseem-020732158.html",
+     "primary": true,
+     "evidence": "The Blanks performed a Beatles song at the memorial, with the choice left to his bandmates"
+    },
+    {
+     "label": "Deadline, оригинал (платный доступ)",
+     "url": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
+     "primary": false,
+     "evidence": "Scrubs brought back a dozen popular recurring cast members from the original series"
+    }
+   ],
+   "rubric": "scripted",
+   "direction_only": false,
+   "id": "n261208-09",
+   "issue": "i2026-12-08",
+   "order": 9,
+   "lead": false,
+   "discovered_at": "2026-12-03T07:48:25.019933+03:00",
+   "delivery_status": "draft_not_sent",
+   "image": {
+    "url": "img/2026-12-08/980f8955bd0590fc07bd.webp",
+    "source_url": "https://s.yimg.com/lo/mysterio/api/bf6889611c3347a8ab3ff3985f6adfd0218e095d0145262ac05c8682c68f0783/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fdc8dd1a44f3d6e1d1c2b5ddeb385a703.jpg",
+    "alt": "«Клиника» вернула десяток героев ради прощания с Тедом и закончила видео из самолёта",
+    "credit": "Deadline (копия на Yahoo): интервью Браффа и Батры",
+    "link": "https://www.yahoo.com/entertainment/tv/articles/scrubs-zach-braff-showrunner-aseem-020732158.html",
+    "caption": "Deadline (копия на Yahoo): интервью Браффа и Батры",
+    "illustration": false,
+    "fit": "cover",
+    "small": "img/2026-12-08/980f8955bd0590fc07bd-640.webp"
+   },
+   "video": null,
+   "verification": {
+    "status": "source_read_and_editorial_audit",
+    "checked_at": "2026-12-03T07:48:25.019939+03:00"
    }
   },
   {
@@ -390,20 +564,20 @@
    ],
    "rubric": "unscripted",
    "direction_only": false,
-   "id": "n261207-07",
-   "issue": "i2026-12-07",
-   "order": 7,
+   "id": "n261208-10",
+   "issue": "i2026-12-08",
+   "order": 10,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.460103+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/7f8e62fa3793815bc97b.webp",
+    "url": "img/2026-12-08/7f8e62fa3793815bc97b.webp",
     "alt": "Endemol Shine Brasil снимет бразильских «Предателей» для Universal+: кастинг уже идёт",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/7f8e62fa3793815bc97b-640.webp"
+    "small": "img/2026-12-08/7f8e62fa3793815bc97b-640.webp"
    },
    "video": null,
    "verification": {
@@ -446,20 +620,20 @@
    ],
    "rubric": "unscripted",
    "direction_only": false,
-   "id": "n261207-08",
-   "issue": "i2026-12-07",
-   "order": 8,
+   "id": "n261208-11",
+   "issue": "i2026-12-08",
+   "order": 11,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.460169+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/91ac3dc5ea6fb3ccdfb1.webp",
+    "url": "img/2026-12-08/91ac3dc5ea6fb3ccdfb1.webp",
     "alt": "TV Nova снимет чешскую «Я — знаменитость» в Колумбии: 20-я версия формата",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/91ac3dc5ea6fb3ccdfb1-640.webp"
+    "small": "img/2026-12-08/91ac3dc5ea6fb3ccdfb1-640.webp"
    },
    "video": null,
    "verification": {
@@ -502,14 +676,14 @@
    ],
    "rubric": "unscripted",
    "direction_only": false,
-   "id": "n261207-09",
-   "issue": "i2026-12-07",
-   "order": 9,
+   "id": "n261208-12",
+   "issue": "i2026-12-08",
+   "order": 12,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.460228+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/edf40400c467eb2b7b3d.webp",
+    "url": "img/2026-12-08/edf40400c467eb2b7b3d.webp",
     "source_url": "https://s.yimg.com/lo/mysterio/api/508d019ad3c88460ef905a0882d72e1e79147473830aba4084725e3e81c028e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F345b45bb5ba2a3fc4cb27df6d30460ad.jpg",
     "alt": "Nutopia впервые выходит на YouTube с шоу, где Голдблюм и Фрай спорят о бананах и ананасах",
     "credit": "Deadline (через Yahoo)",
@@ -517,7 +691,7 @@
     "caption": "Deadline (через Yahoo)",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/edf40400c467eb2b7b3d-640.webp"
+    "small": "img/2026-12-08/edf40400c467eb2b7b3d-640.webp"
    },
    "video": null,
    "verification": {
@@ -560,20 +734,20 @@
    ],
    "rubric": "unscripted",
    "direction_only": false,
-   "id": "n261207-10",
-   "issue": "i2026-12-07",
-   "order": 10,
+   "id": "n261208-13",
+   "issue": "i2026-12-08",
+   "order": 13,
    "lead": false,
    "discovered_at": "2026-12-03T07:48:25.019991+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/056ce5ad32af9c1d0d36.webp",
+    "url": "img/2026-12-08/056ce5ad32af9c1d0d36.webp",
     "alt": "Prisma+ расширила реалити блогера Juve с одной семьи до семи после 3000 заявок за полчаса",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/056ce5ad32af9c1d0d36-640.webp"
+    "small": "img/2026-12-08/056ce5ad32af9c1d0d36-640.webp"
    },
    "video": null,
    "verification": {
@@ -612,18 +786,164 @@
    ],
    "rubric": "unscripted",
    "image": {
-    "url": "img/2026-12-07/20aa33bfb8ad4c580a5f.webp",
+    "url": "img/2026-12-08/20aa33bfb8ad4c580a5f.webp",
     "alt": "Skydance TV заказала два сингапурских реалити из 89 заявок программы IMDA",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/20aa33bfb8ad4c580a5f-640.webp"
+    "small": "img/2026-12-08/20aa33bfb8ad4c580a5f-640.webp"
    },
    "video": null,
-   "id": "n261207-11",
-   "issue": "i2026-12-07",
-   "order": 11,
+   "id": "n261208-14",
+   "issue": "i2026-12-08",
+   "order": 14,
+   "lead": false,
+   "direction_only": false
+  },
+  {
+   "title": "The Greatest Duo MENA",
+   "headline": "The Greatest Duo сделают на арабском: Global Agency и OGMENTED адаптируют шоу для Ближнего Востока",
+   "cover_word": "Дуэты в Дубае",
+   "dek": "Двенадцать эпизодов о том, как певцы идут к «Золотой сцене» парами и теряют их по пути.",
+   "what": "Турецкая Global Agency договорилась с дубайской студией OGMENTED об арабской адаптации формата The Greatest Duo для прайм-тайма на Ближнем Востоке и в Северной Африке. Формат показали на Mipcom как часть празднования 20-летия компании. Для CEO OGMENTED Бассема Кристо это первая сделка с Global Agency.",
+   "mechanics": "Это музыкально-отношенческое соревнование на 12 эпизодов. Дуэты составляют друзья, родственники, романтические партнёры или бывшие участники групп. Каждого певца судят индивидуально, пока пары поднимаются к «Золотой сцене». По ходу шоу дуэты воссоединяются, распадаются и образуют новые союзы. Ранее формат уже продан в Италию (Endemol Italia), Германию (BriskPace) и во Францию и Бельгию (Hervé Hubert). Платформа, дата показа и ведущие в сообщении не названы.",
+   "why": "Формат выходит на пятую территорию через идею, которая хорошо переводится в регион с сильными семейными связями, и это подчёркивают обе стороны сделки.",
+   "country": "ОАЭ / регион MENA",
+   "status": "Сделка объявлена 2 декабря 2026; даты показа нет",
+   "event_key": "global-agency-ogmented-the-greatest-duo-mena-adaptation-2026-12-02",
+   "date_iso": "2026-12-02",
+   "first_published_at": "2026-12-02",
+   "date_precision": "day",
+   "selected_because": "Новая территория для формата, ранее освещённого только по Германии и Франции; свежий выход на арабский рынок.",
+   "image_url": "",
+   "image_credit": "PRODU",
+   "image_page": "https://www.produ.com/television/noticias/the-greatest-duo-de-global-agency-llega-a-oriente-medio-con-ogmented/",
+   "video_url": "",
+   "sources": [
+    {
+     "label": "PRODU",
+     "url": "https://www.produ.com/television/noticias/the-greatest-duo-de-global-agency-llega-a-oriente-medio-con-ogmented/",
+     "primary": true,
+     "evidence": "Global Agency cerró un acuerdo con OGMENTED para adaptar al árabe The Greatest Duo"
+    }
+   ],
+   "rubric": "unscripted",
+   "direction_only": false,
+   "id": "n261208-15",
+   "issue": "i2026-12-08",
+   "order": 15,
+   "lead": false,
+   "discovered_at": "2026-12-02T21:28:05.460494+03:00",
+   "delivery_status": "draft_not_sent",
+   "image": {
+    "url": "img/2026-12-08/7ccebe1f1307e36044ab.webp",
+    "alt": "The Greatest Duo сделают на арабском: Global Agency и OGMENTED адаптируют шоу для Ближнего Востока",
+    "credit": "Fresh Juice",
+    "caption": "",
+    "illustration": true,
+    "fit": "cover",
+    "small": "img/2026-12-08/7ccebe1f1307e36044ab-640.webp"
+   },
+   "video": null,
+   "verification": {
+    "status": "source_read_and_editorial_audit",
+    "checked_at": "2026-12-03T07:48:25.017622+03:00"
+   }
+  },
+  {
+   "title": "América Multimedia переносит YouTube-форматы на ТВ",
+   "headline": "América Multimedia несёт на ТВ формат, рождённый на YouTube, и шоу для пожилых певцов",
+   "cover_word": "YouTube-формат выходит на ТВ",
+   "dek": "Перуанская компания показала «Preventa 2027»: ТВ-версия YouTube-шоу Chapa tu money и певческий конкурс Antes de partir.",
+   "what": "Перуанская América Multimedia 30 ноября представила индустрии свой «Preventa 2027» под слоганом «Todos nos ven». Среди нон-скрипта: второй сезон Chapa tu money con Mateo, ТВ-версия формата, придуманного на YouTube-канале No Somos TV; программа продюсируется вместе с No Somos TV, ведёт Матео Гарридо Лекка. Antes de partir — певческое шоу для пожилых участников, которое родилось на цифровой площадке No Somos TV и теперь идёт на открытое ТВ: десять участников, три жюри и один ведущий. ¡Qué dicen los peruanos! — формат, где семьи борются за денежные призы, отвечая, что думают о том или ином вопросе люди. La nueva voz de Corazón Serrano ищет нового участника группы.",
+   "mechanics": "Ключевой приём: сначала формат проверяют в YouTube-аудитории, затем переносят на эфир. Для первого сезона Chapa tu money компания называет премьеру 18 июля (год в тексте не указан) и 8,9 пункта рейтинга в Лиме и шести других городах. Кроме того, компания объявила о первых микродрамах и вертикальных ИИ-сериалах, но подробностей в материале нет.",
+   "why": "Типичный маршрут «YouTube — ТВ» в Латинской Америке: вещатель берёт уже проверенный формат и сохраняет связь с цифровыми авторами.",
+   "country": "Перу",
+   "status": "Анонсирован на 2027 год; даты выхода не названы",
+   "event_key": "america-multimedia-preventa-2027-youtube-born-formats-peru-2026-11-30",
+   "date_iso": "2026-11-30",
+   "first_published_at": "2026-11-30",
+   "date_precision": "day",
+   "selected_because": "Свежая презентация сетки с конкретными форматами и механикой переноса с YouTube на ТВ; в журнале не освещалась.",
+   "image_url": "",
+   "image_credit": "",
+   "image_page": "https://www.produ.com/television/noticias/america-multimedia-adaptara-producira-sus-primeros-microdramas-y-seguira-su-apuesta-por-formatos-nacidos-youtube/",
+   "video_url": "",
+   "sources": [
+    {
+     "label": "PRODU: América Multimedia presenta Preventa 2027",
+     "url": "https://www.produ.com/television/noticias/america-multimedia-adaptara-producira-sus-primeros-microdramas-y-seguira-su-apuesta-por-formatos-nacidos-youtube/",
+     "primary": true,
+     "evidence": "América Multimedia presentó su Preventa 2027, con la que anunció nuevas ficciones, realities, concursos"
+    }
+   ],
+   "rubric": "unscripted",
+   "direction_only": false,
+   "id": "n261208-16",
+   "issue": "i2026-12-08",
+   "order": 16,
+   "lead": false,
+   "discovered_at": "2026-11-30T21:47:43.763249+03:00",
+   "delivery_status": "draft_not_sent",
+   "image": {
+    "url": "img/2026-12-08/6ef3f8a01a0514f357da.webp",
+    "alt": "América Multimedia несёт на ТВ формат, рождённый на YouTube, и шоу для пожилых певцов",
+    "credit": "Fresh Juice",
+    "caption": "",
+    "illustration": true,
+    "fit": "cover",
+    "small": "img/2026-12-08/6ef3f8a01a0514f357da-640.webp"
+   },
+   "video": null,
+   "verification": {
+    "status": "source_read_and_editorial_audit",
+    "checked_at": "2026-11-30T21:47:43.764356+03:00"
+   }
+  },
+  {
+   "title": "TradeMasters",
+   "headline": "CBS запускает шоу о рабочих профессиях, которое оплачивает производитель кондиционеров",
+   "cover_word": "Шоу про мастеров",
+   "dek": "Ведущий Дэйв Маррс пробует профессии от подводной сварки до управления краном; спонсор — Daikin.",
+   "what": "CBS 2 января 2027 года выпустит TradeMasters в субботнем блоке CBS WKND, где идут познавательные программы для подростков. Шоу производит Hearst Media Production Group вместе с Epic Entertainment and Media Group, спонсор сериала — Daikin Comfort Technologies North America. Ведёт Дэйв Маррс, известный по Fixer to Fabulous на HGTV; анонс вышел в первых числах декабря.",
+   "mechanics": "Маррс ездит по стране и сам пробует рабочие профессии: коммерческий дайвинг и подводную сварку в Хьюстоне, автоспорт в Огайо, управление краном, соревнования электромонтёров International Lineman's Rodeo в Канзас-Сити. В каждом выпуске есть рубрика Beyond the Trade с представителем Daikin. Получасовые эпизоды формально закрывают требования к образовательному блоку для зрителей 13–16 лет, а шоу дополнительно идёт на Pluto TV и CBS.com.",
+   "why": "Бренд получает не рекламную паузу, а собственное шоу в эфире большого канала, причём в слоте, который канал обязан чем-то заполнить. Тема рабочих профессий понятна и родителям, и подросткам, и её легко адаптировать: тот же ход подходит любому производителю оборудования или инструментов.",
+   "country": "США",
+   "status": "Премьера на CBS 2 января 2027 года, блок CBS WKND; также Pluto TV и CBS.com",
+   "event_key": "cbs-hearst-daikin-trademasters-vocational-series-us-2026-12-03",
+   "date_iso": "2026-12-03",
+   "first_published_at": "2026-12-03",
+   "date_precision": "day",
+   "selected_because": "Брендированное познавательное шоу в эфире большого канала; добавлено при пересборке недельного выпуска.",
+   "sources": [
+    {
+     "label": "TV Insider: Dave Marrs announces new CBS show TradeMasters",
+     "url": "https://www.tvinsider.com/1307118/dave-marrs-new-show-trademasters-cbs-premiere-date-jenny-marrs-details/",
+     "primary": true,
+     "evidence": "premieres on CBS on Saturday, January 2"
+    },
+    {
+     "label": "Daikin: TradeMasters",
+     "url": "https://daikincomfort.com/trademasters",
+     "primary": true,
+     "evidence": "produced by Hearst Media Production Group (HMPG) and series sponsor Daikin"
+    }
+   ],
+   "rubric": "unscripted",
+   "image": {
+    "url": "img/2026-12-08/05de03cdaa2cd39128f4.webp",
+    "alt": "CBS запускает шоу о рабочих профессиях, которое оплачивает производитель кондиционеров",
+    "credit": "Fresh Juice",
+    "caption": "",
+    "illustration": true,
+    "fit": "cover",
+    "small": "img/2026-12-08/05de03cdaa2cd39128f4-640.webp"
+   },
+   "video": null,
+   "id": "n261208-17",
+   "issue": "i2026-12-08",
+   "order": 17,
    "lead": false,
    "direction_only": false
   },
@@ -656,14 +976,14 @@
    ],
    "rubric": "doc",
    "direction_only": false,
-   "id": "n261207-12",
-   "issue": "i2026-12-07",
-   "order": 12,
+   "id": "n261208-18",
+   "issue": "i2026-12-08",
+   "order": 18,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235455+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/404a17e3cf1117085e54.webp",
+    "url": "img/2026-12-08/404a17e3cf1117085e54.webp",
     "source_url": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1982037.jpg",
     "alt": "Netflix снял дело Сала без главных героев: семья отказалась, телефоны бросали",
     "credit": "Alicante Plaza: интервью с Макси Гонсалесом",
@@ -671,7 +991,7 @@
     "caption": "Alicante Plaza: интервью с Макси Гонсалесом",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/404a17e3cf1117085e54-640.webp"
+    "small": "img/2026-12-08/404a17e3cf1117085e54-640.webp"
    },
    "video": null,
    "verification": {
@@ -714,14 +1034,14 @@
    ],
    "rubric": "doc",
    "direction_only": false,
-   "id": "n261207-13",
-   "issue": "i2026-12-07",
-   "order": 13,
+   "id": "n261208-19",
+   "issue": "i2026-12-08",
+   "order": 19,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235881+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/5d5002dc82fcd0afef27.webp",
+    "url": "img/2026-12-08/5d5002dc82fcd0afef27.webp",
     "source_url": "https://s.yimg.com/lo/mysterio/api/7656beedb12a58e0de429d357b208b12569761c189d742337e6950274c31fd15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fb821750983f5600d34787476ffb4f663.jpg",
     "alt": "Prime Video выложил три серии о FTX с тюремными интервью Бэнкмана-Фрида",
     "credit": "People (через Yahoo): интервью о доступе к Бэнкману-Фриду",
@@ -729,7 +1049,7 @@
     "caption": "People (через Yahoo): интервью о доступе к Бэнкману-Фриду",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/5d5002dc82fcd0afef27-640.webp"
+    "small": "img/2026-12-08/5d5002dc82fcd0afef27-640.webp"
    },
    "video": null,
    "verification": {
@@ -766,21 +1086,21 @@
    ],
    "rubric": "doc",
    "direction_only": false,
-   "id": "n261207-14",
-   "issue": "i2026-12-07",
-   "order": 14,
+   "id": "n261208-20",
+   "issue": "i2026-12-08",
+   "order": 20,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.458767+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/8cdb37ca46a5ecf97879.webp",
+    "url": "img/2026-12-08/8cdb37ca46a5ecf97879.webp",
     "alt": "Guardian выложит документалку NAZA бесплатно на сайте 7 декабря с субтитрами на 20+ языков",
     "credit": "The Guardian / JW Films via TheWrap",
     "caption": "The Guardian / JW Films via TheWrap",
     "link": "https://www.thewrap.com/creative-content/movies/naza-streaming-free-the-guardian-website/",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/8cdb37ca46a5ecf97879-640.webp"
+    "small": "img/2026-12-08/8cdb37ca46a5ecf97879-640.webp"
    },
    "video": null,
    "verification": {
@@ -823,20 +1143,20 @@
    ],
    "rubric": "doc",
    "direction_only": false,
-   "id": "n261207-15",
-   "issue": "i2026-12-07",
-   "order": 15,
+   "id": "n261208-21",
+   "issue": "i2026-12-08",
+   "order": 21,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.460586+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/65c97770c95e32ed5cab.webp",
+    "url": "img/2026-12-08/65c97770c95e32ed5cab.webp",
     "alt": "Channel 4 за пару часов до эфира снял фильм о Хью Эдвардсе, снимавшийся почти год",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/65c97770c95e32ed5cab-640.webp"
+    "small": "img/2026-12-08/65c97770c95e32ed5cab-640.webp"
    },
    "video": null,
    "verification": {
@@ -873,14 +1193,14 @@
    ],
    "rubric": "doc",
    "direction_only": false,
-   "id": "n261207-16",
-   "issue": "i2026-12-07",
-   "order": 16,
+   "id": "n261208-22",
+   "issue": "i2026-12-08",
+   "order": 22,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.460638+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/201038164bf8f700802c.webp",
+    "url": "img/2026-12-08/201038164bf8f700802c.webp",
     "source_url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/11/the-origin-of-ultraman.jpg",
     "alt": "Кора-эда и дель Торо обсуждают «Ультрамена» в доке Netflix к 60-летию франшизы",
     "credit": "What's on Netflix",
@@ -888,7 +1208,7 @@
     "caption": "What's on Netflix",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/201038164bf8f700802c-640.webp"
+    "small": "img/2026-12-08/201038164bf8f700802c-640.webp"
    },
    "video": null,
    "verification": {
@@ -925,21 +1245,21 @@
    ],
    "rubric": "digital",
    "direction_only": false,
-   "id": "n261207-17",
-   "issue": "i2026-12-07",
-   "order": 17,
+   "id": "n261208-23",
+   "issue": "i2026-12-08",
+   "order": 23,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235178+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/4c5f5767717a8bc8a27e.webp",
+    "url": "img/2026-12-08/4c5f5767717a8bc8a27e.webp",
     "alt": "BBC Studios перемонтирует EastEnders и Silent Witness в вертикальные драмы для сервиса epis",
     "credit": "Televisual",
     "caption": "Televisual",
     "link": "https://www.televisual.com/news/silent-witness-eastenders-reimagined-as-vertical-dramas/",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/4c5f5767717a8bc8a27e-640.webp"
+    "small": "img/2026-12-08/4c5f5767717a8bc8a27e-640.webp"
    },
    "video": null,
    "verification": {
@@ -976,14 +1296,14 @@
    ],
    "rubric": "digital",
    "direction_only": false,
-   "id": "n261207-18",
-   "issue": "i2026-12-07",
-   "order": 18,
+   "id": "n261208-24",
+   "issue": "i2026-12-08",
+   "order": 24,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235214+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/75c3bd3f5b2176a11e54.webp",
+    "url": "img/2026-12-08/75c3bd3f5b2176a11e54.webp",
     "source_url": "https://prcdn.freetls.fastly.net/release_image/195339/1/195339-1-858290bb9dc5d854512522af608f38c8-1731x909.png",
     "alt": "Пять японских телекомпаний выпустят вертикальные драмы в BUMP 18 декабря целыми сезонами",
     "credit": "Японская ассоциация короткого видео / PR TIMES",
@@ -991,7 +1311,7 @@
     "caption": "Японская ассоциация короткого видео / PR TIMES",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/75c3bd3f5b2176a11e54-640.webp"
+    "small": "img/2026-12-08/75c3bd3f5b2176a11e54-640.webp"
    },
    "video": null,
    "verification": {
@@ -1028,14 +1348,14 @@
    ],
    "rubric": "digital",
    "direction_only": false,
-   "id": "n261207-19",
-   "issue": "i2026-12-07",
-   "order": 19,
+   "id": "n261208-25",
+   "issue": "i2026-12-08",
+   "order": 25,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235280+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/ed8d95a5a5b465e56aac.webp",
+    "url": "img/2026-12-08/ed8d95a5a5b465e56aac.webp",
     "source_url": "https://www.tubefilter.com/wp-content/uploads/2026/12/critrole-movie-1400x825.jpg",
     "alt": "Critical Role сделает живой фильм по D&D-вебсериалу: первый кинопроект Fox Creator Studios",
     "credit": "Critical Role / Tubefilter",
@@ -1043,7 +1363,7 @@
     "caption": "Critical Role / Tubefilter",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/ed8d95a5a5b465e56aac-640.webp"
+    "small": "img/2026-12-08/ed8d95a5a5b465e56aac-640.webp"
    },
    "video": null,
    "verification": {
@@ -1086,14 +1406,14 @@
    ],
    "rubric": "digital",
    "direction_only": false,
-   "id": "n261207-20",
-   "issue": "i2026-12-07",
-   "order": 20,
+   "id": "n261208-26",
+   "issue": "i2026-12-08",
+   "order": 26,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235527+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/dec55444b1f23a0374b0.webp",
+    "url": "img/2026-12-08/dec55444b1f23a0374b0.webp",
     "source_url": "https://mmx.prnewswire.com/media/MS2043955/Nastya-Live-Performance-at-The-Wiltern.jpg?id=OA3103698&p=facebook",
     "alt": "Like Nastya собрала Wiltern за месяц до концерта и делает это без агентств",
     "credit": "PR Newswire — Like Nastya Sells Out The Wiltern",
@@ -1101,7 +1421,7 @@
     "caption": "PR Newswire — Like Nastya Sells Out The Wiltern",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/dec55444b1f23a0374b0-640.webp"
+    "small": "img/2026-12-08/dec55444b1f23a0374b0-640.webp"
    },
    "video": null,
    "verification": {
@@ -1138,14 +1458,14 @@
    ],
    "rubric": "digital",
    "direction_only": false,
-   "id": "n261207-21",
-   "issue": "i2026-12-07",
-   "order": 21,
+   "id": "n261208-27",
+   "issue": "i2026-12-08",
+   "order": 27,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235846+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/1d9c01e477f76feeacc1.webp",
+    "url": "img/2026-12-08/1d9c01e477f76feeacc1.webp",
     "source_url": "https://www.tubefilter.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-1.13.48-PM.png",
     "alt": "Comscore подсчитал: реклама у креаторов на $11,6 млрд заменила бы ТВ за $61,6 млрд",
     "credit": "Tubefilter — Advertisers underestimated the value of creators by $50 billion",
@@ -1153,7 +1473,7 @@
     "caption": "Tubefilter — Advertisers underestimated the value of creators by $50 billion",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/1d9c01e477f76feeacc1-640.webp"
+    "small": "img/2026-12-08/1d9c01e477f76feeacc1-640.webp"
    },
    "video": null,
    "verification": {
@@ -1190,14 +1510,14 @@
    ],
    "rubric": "branded",
    "direction_only": false,
-   "id": "n261207-22",
-   "issue": "i2026-12-07",
-   "order": 22,
+   "id": "n261208-28",
+   "issue": "i2026-12-08",
+   "order": 28,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235347+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/dbb7a81f85734138c459.webp",
+    "url": "img/2026-12-08/dbb7a81f85734138c459.webp",
     "source_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89182_social.jpg?rnd=326830",
     "alt": "«Сбер» снял «Тихую кассу» с глухими актрисами, чтобы показать жестовый ИИ «Мира»",
     "credit": "Sostav",
@@ -1205,7 +1525,7 @@
     "caption": "Sostav",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/dbb7a81f85734138c459-640.webp"
+    "small": "img/2026-12-08/dbb7a81f85734138c459-640.webp"
    },
    "video": null,
    "verification": {
@@ -1242,14 +1562,14 @@
    ],
    "rubric": "branded",
    "direction_only": false,
-   "id": "n261207-23",
-   "issue": "i2026-12-07",
-   "order": 23,
+   "id": "n261208-29",
+   "issue": "i2026-12-08",
+   "order": 29,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235805+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/dc90e9e78951380337a3.webp",
+    "url": "img/2026-12-08/dc90e9e78951380337a3.webp",
     "source_url": "https://www.mars.com/sites/g/files/dfsbuz106/files/2026-12/261119_Snickers_SB_KV_16x9%20%281%29.png",
     "alt": "Snickers вернётся на Super Bowl LXI после семи лет паузы с лозунгом про голод",
     "credit": "Mars",
@@ -1257,7 +1577,7 @@
     "caption": "Mars",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/dc90e9e78951380337a3-640.webp"
+    "small": "img/2026-12-08/dc90e9e78951380337a3-640.webp"
    },
    "video": null,
    "verification": {
@@ -1300,14 +1620,14 @@
    ],
    "rubric": "branded",
    "direction_only": false,
-   "id": "n261207-24",
-   "issue": "i2026-12-07",
-   "order": 24,
+   "id": "n261208-30",
+   "issue": "i2026-12-08",
+   "order": 30,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.462240+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/b30bca575c824172d697.webp",
+    "url": "img/2026-12-08/b30bca575c824172d697.webp",
     "source_url": "https://marcommnews.com/wp-content/uploads/2026/12/EE-Christmas-advert-2026_-Theres-no-Christmas-like-your-Christmas-2.jpg",
     "alt": "EE снял для соцсетей ситком из трёх серий: звезда Derry Girls застряла на Рождество в чужой семье",
     "credit": "MarComm News",
@@ -1315,7 +1635,7 @@
     "caption": "MarComm News",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/b30bca575c824172d697-640.webp"
+    "small": "img/2026-12-08/b30bca575c824172d697-640.webp"
    },
    "video": {
     "label": "Видео проекта",
@@ -1355,14 +1675,14 @@
    ],
    "rubric": "branded",
    "direction_only": false,
-   "id": "n261207-25",
-   "issue": "i2026-12-07",
-   "order": 25,
+   "id": "n261208-31",
+   "issue": "i2026-12-08",
+   "order": 31,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.462310+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/8c530e8ee4ebf8230382.webp",
+    "url": "img/2026-12-08/8c530e8ee4ebf8230382.webp",
     "source_url": "https://all-things-nordic.com/wp-content/uploads/2026/12/5054-1024x768.jpg",
     "alt": "Oatly убрала логотип с формы Malmö FF: майка стала абонементом на женские матчи за 1 599 крон",
     "credit": "All Things Nordic (по пресс-релизу AWB)",
@@ -1370,7 +1690,7 @@
     "caption": "All Things Nordic (по пресс-релизу AWB)",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/8c530e8ee4ebf8230382-640.webp"
+    "small": "img/2026-12-08/8c530e8ee4ebf8230382-640.webp"
    },
    "video": null,
    "verification": {
@@ -1407,20 +1727,20 @@
    ],
    "rubric": "branded",
    "direction_only": false,
-   "id": "n261207-26",
-   "issue": "i2026-12-07",
-   "order": 26,
+   "id": "n261208-32",
+   "issue": "i2026-12-08",
+   "order": 32,
    "lead": false,
    "discovered_at": "2026-11-30T21:47:43.764888+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/85f521c29f3bd82c4bb1.webp",
+    "url": "img/2026-12-08/85f521c29f3bd82c4bb1.webp",
     "alt": "«ВкусВилл» снял миграцию новогодних столов как кино о дикой природе, с вожаком стада",
     "credit": "Fresh Juice",
     "caption": "",
     "illustration": true,
     "fit": "cover",
-    "small": "img/2026-12-07/85f521c29f3bd82c4bb1-640.webp"
+    "small": "img/2026-12-08/85f521c29f3bd82c4bb1-640.webp"
    },
    "video": null,
    "verification": {
@@ -1457,14 +1777,14 @@
    ],
    "rubric": "short",
    "direction_only": false,
-   "id": "n261207-27",
-   "issue": "i2026-12-07",
-   "order": 27,
+   "id": "n261208-33",
+   "issue": "i2026-12-08",
+   "order": 33,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.234947+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/6e1872b72c7ed4e1036a.webp",
+    "url": "img/2026-12-08/6e1872b72c7ed4e1036a.webp",
     "source_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89168_social.jpg?rnd=233322",
     "alt": "«Дикси» сняла пять вертикальных серий про «Пухатырей» с ИИ и дешевле в 5–7 раз",
     "credit": "Sostav: кейс «Пухатыри» для «Дикси»",
@@ -1472,7 +1792,7 @@
     "caption": "Sostav: кейс «Пухатыри» для «Дикси»",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/6e1872b72c7ed4e1036a-640.webp"
+    "small": "img/2026-12-08/6e1872b72c7ed4e1036a-640.webp"
    },
    "video": null,
    "verification": {
@@ -1509,14 +1829,14 @@
    ],
    "rubric": "short",
    "direction_only": false,
-   "id": "n261207-28",
-   "issue": "i2026-12-07",
-   "order": 28,
+   "id": "n261208-34",
+   "issue": "i2026-12-08",
+   "order": 34,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235013+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/724d582a52492e28453d.webp",
+    "url": "img/2026-12-08/724d582a52492e28453d.webp",
     "source_url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/OA-Asia-Micro-Series-Challenge-KV-FINAL-copy.jpg",
     "alt": "Агентства BBDO, McCann и TBWA в Азии соревнуются в шестисерийных микросериалах на TikTok",
     "credit": "Omnicom Advertising Asia / Campaign Brief Asia",
@@ -1524,7 +1844,7 @@
     "caption": "Omnicom Advertising Asia / Campaign Brief Asia",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/724d582a52492e28453d-640.webp"
+    "small": "img/2026-12-08/724d582a52492e28453d-640.webp"
    },
    "video": null,
    "verification": {
@@ -1561,14 +1881,14 @@
    ],
    "rubric": "short",
    "direction_only": false,
-   "id": "n261207-29",
-   "issue": "i2026-12-07",
-   "order": 29,
+   "id": "n261208-35",
+   "issue": "i2026-12-08",
+   "order": 35,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235084+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/bdeedba72c398b1530a1.webp",
+    "url": "img/2026-12-08/bdeedba72c398b1530a1.webp",
     "source_url": "https://digiday.com/wp-content/uploads/sites/3/2026/08/creators-business-digiday.png",
     "alt": "Digiday насчитал 13 брендов с рождественскими микродрамами: пилот стоит $12–15 тысяч",
     "credit": "Digiday",
@@ -1576,7 +1896,7 @@
     "caption": "Digiday",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/bdeedba72c398b1530a1-640.webp"
+    "small": "img/2026-12-08/bdeedba72c398b1530a1-640.webp"
    },
    "video": null,
    "verification": {
@@ -1619,14 +1939,14 @@
    ],
    "rubric": "short",
    "direction_only": false,
-   "id": "n261207-30",
-   "issue": "i2026-12-07",
-   "order": 30,
+   "id": "n261208-36",
+   "issue": "i2026-12-08",
+   "order": 36,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.462684+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/306dd9fa8dfb93f04845.webp",
+    "url": "img/2026-12-08/306dd9fa8dfb93f04845.webp",
     "source_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjB3CW_LBoOQ5vLS7-PWoPmuIAst0vDT_PXRJOJBQxhFm5q0Jd7NfwKWM3iNZWrYn9xGhtZWlWWbDV8l6vrR0M2mAbDRL7Uuh1Cu5MhDcSx-lbNdzl_CDUxwaTTEecOK0be5b5yYd3iXk558TrKFKfZMeK3rHArKBlqcglELnqrgzaDZ5SeaI1pSqu2R70k/w1600/89284ef25eb847b89c10d3ae80fec251_01.jpeg",
     "alt": "Globoplay выложил разом 51 вертикальную серию рождественской мелодрамы, семь открыл всем",
     "credit": "Universo da TV (декабрьская сетка Globoplay)",
@@ -1634,7 +1954,7 @@
     "caption": "Universo da TV (декабрьская сетка Globoplay)",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/306dd9fa8dfb93f04845-640.webp"
+    "small": "img/2026-12-08/306dd9fa8dfb93f04845-640.webp"
    },
    "video": null,
    "verification": {
@@ -1677,21 +1997,21 @@
    ],
    "rubric": "short",
    "direction_only": false,
-   "id": "n261207-31",
-   "issue": "i2026-12-07",
-   "order": 31,
+   "id": "n261208-37",
+   "issue": "i2026-12-08",
+   "order": 37,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.462926+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/f020790c0b99b041afb1.webp",
+    "url": "img/2026-12-08/f020790c0b99b041afb1.webp",
     "alt": "M6+ открыл бесплатный раздел из пяти микродрам на 350 серий, только в мобильном приложении",
     "credit": "M6 via Mind Media",
     "caption": "M6 via Mind Media",
     "link": "https://www.mntd.fr/m6-lance-une-offre-de-microdramas-gratuite-reservee-a-son-application-mobile/",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/f020790c0b99b041afb1-640.webp"
+    "small": "img/2026-12-08/f020790c0b99b041afb1-640.webp"
    },
    "video": null,
    "verification": {
@@ -1728,14 +2048,14 @@
    ],
    "rubric": "sport",
    "direction_only": false,
-   "id": "n261207-32",
-   "issue": "i2026-12-07",
-   "order": 32,
+   "id": "n261208-38",
+   "issue": "i2026-12-08",
+   "order": 38,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235558+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/39853836c9b66d272e94.webp",
+    "url": "img/2026-12-08/39853836c9b66d272e94.webp",
     "source_url": "https://podcastingtoday.co.uk/wp-content/uploads/2026/12/talkSPORT_FC_for_Creators.jpg",
     "alt": "talkSPORT открыл сеть креаторов, отдав им доступ к радиоправам на Премьер-лигу",
     "credit": "talkSPORT / PodcastingToday",
@@ -1743,7 +2063,7 @@
     "caption": "talkSPORT / PodcastingToday",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/39853836c9b66d272e94-640.webp"
+    "small": "img/2026-12-08/39853836c9b66d272e94-640.webp"
    },
    "video": null,
    "verification": {
@@ -1786,14 +2106,14 @@
    ],
    "rubric": "sport",
    "direction_only": false,
-   "id": "n261207-33",
-   "issue": "i2026-12-07",
-   "order": 33,
+   "id": "n261208-39",
+   "issue": "i2026-12-08",
+   "order": 39,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.235979+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/7e2975d4b079d1dcba4c.webp",
+    "url": "img/2026-12-08/7e2975d4b079d1dcba4c.webp",
     "source_url": "https://www.wwe.com/f/styles/og_image/public/2026/11/20261130_CenaClassicKA_16x9_Date.jpg",
     "alt": "WWE отдала выбор победителей Cena Classic подписчикам Club WWE прямо во время шоу",
     "credit": "WWE: The John Cena Classic",
@@ -1801,7 +2121,7 @@
     "caption": "WWE: The John Cena Classic",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/7e2975d4b079d1dcba4c-640.webp"
+    "small": "img/2026-12-08/7e2975d4b079d1dcba4c-640.webp"
    },
    "video": null,
    "verification": {
@@ -1838,14 +2158,14 @@
    ],
    "rubric": "sport",
    "direction_only": false,
-   "id": "n261207-34",
-   "issue": "i2026-12-07",
-   "order": 34,
+   "id": "n261208-40",
+   "issue": "i2026-12-08",
+   "order": 40,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.459050+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/6c62eaee0b458c310016.webp",
+    "url": "img/2026-12-08/6c62eaee0b458c310016.webp",
     "source_url": "https://www.tubefilter.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-1.04.07-PM-1400x825.png",
     "alt": "Dude Perfect стали первым официальным креатором Dallas Cowboys: с контентом, мерчем и живыми событиями",
     "credit": "Dude Perfect (via Tubefilter)",
@@ -1853,7 +2173,7 @@
     "caption": "Dude Perfect (via Tubefilter)",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/6c62eaee0b458c310016-640.webp"
+    "small": "img/2026-12-08/6c62eaee0b458c310016-640.webp"
    },
    "video": null,
    "verification": {
@@ -1902,14 +2222,14 @@
    ],
    "rubric": "sport",
    "direction_only": false,
-   "id": "n261207-35",
-   "issue": "i2026-12-07",
-   "order": 35,
+   "id": "n261208-41",
+   "issue": "i2026-12-08",
+   "order": 41,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.462967+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/51f24eaaccc50fc66550.webp",
+    "url": "img/2026-12-08/51f24eaaccc50fc66550.webp",
     "source_url": "https://www.sportsvideo.org/wp-content/uploads/2026/12/NEW-Featured-Image-Website-90.jpg",
     "alt": "ESPN готовит к первому Super Bowl 24 часа прямого эфира и пляжную студию",
     "credit": "Sports Video Group",
@@ -1917,7 +2237,7 @@
     "caption": "Sports Video Group",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/51f24eaaccc50fc66550-640.webp"
+    "small": "img/2026-12-08/51f24eaaccc50fc66550-640.webp"
    },
    "video": null,
    "verification": {
@@ -1960,14 +2280,14 @@
    ],
    "rubric": "sport",
    "direction_only": false,
-   "id": "n261207-36",
-   "issue": "i2026-12-07",
-   "order": 36,
+   "id": "n261208-42",
+   "issue": "i2026-12-08",
+   "order": 42,
    "lead": false,
    "discovered_at": "2026-12-02T21:28:05.463720+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/2c8e7e60a32d5371be08.webp",
+    "url": "img/2026-12-08/2c8e7e60a32d5371be08.webp",
     "source_url": "https://www.sportsvideo.org/wp-content/uploads/2026/05/Upcoming-Events-SVG-Summit-1.jpg",
     "alt": "Мэннинг и Айзен возвращают «Команду Мэддена» с Omaha Productions через 25 лет после финала",
     "credit": "Sports Video Group",
@@ -1975,7 +2295,7 @@
     "caption": "Sports Video Group",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/2c8e7e60a32d5371be08-640.webp"
+    "small": "img/2026-12-08/2c8e7e60a32d5371be08-640.webp"
    },
    "video": null,
    "verification": {
@@ -2018,14 +2338,14 @@
    ],
    "rubric": "event",
    "direction_only": false,
-   "id": "n261207-37",
-   "issue": "i2026-12-07",
-   "order": 37,
+   "id": "n261208-43",
+   "issue": "i2026-12-08",
+   "order": 43,
    "lead": false,
    "discovered_at": "2026-12-06T21:27:52.234907+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/ab5015507b21755f80e0.webp",
+    "url": "img/2026-12-08/ab5015507b21755f80e0.webp",
     "source_url": "https://uploads.lebonbon.fr/source/2026/november/2095562/fete-lumieres-2026-programme-etincelant-edition-20_2_1200.jpg",
     "alt": "В Лионе на Fête des Lumières можно сыграть в Pac-Man размером с комнату",
     "credit": "Le Bonbon Lyon: programme 2026, 27 œuvres",
@@ -2033,7 +2353,7 @@
     "caption": "Le Bonbon Lyon: programme 2026, 27 œuvres",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/ab5015507b21755f80e0-640.webp"
+    "small": "img/2026-12-08/ab5015507b21755f80e0-640.webp"
    },
    "video": null,
    "verification": {
@@ -2076,21 +2396,21 @@
    ],
    "rubric": "event",
    "direction_only": false,
-   "id": "n261207-38",
-   "issue": "i2026-12-07",
-   "order": 38,
+   "id": "n261208-44",
+   "issue": "i2026-12-08",
+   "order": 44,
    "lead": false,
    "discovered_at": "2026-11-30T21:47:43.767625+03:00",
    "delivery_status": "draft_not_sent",
    "image": {
-    "url": "img/2026-12-07/b9320e5bf0c1bb777d46.webp",
+    "url": "img/2026-12-08/b9320e5bf0c1bb777d46.webp",
     "alt": "Banijay запускает 45-минутное VR-приключение с выбором пиратских занятий",
     "credit": "Banijay Live Studio / Excurio",
     "caption": "Banijay Live Studio / Excurio",
     "link": "https://www.banijay.com/blog/2026/11/30/banijay-live-studio-and-excurio-launch-original-im",
     "illustration": false,
     "fit": "cover",
-    "small": "img/2026-12-07/b9320e5bf0c1bb777d46-640.webp"
+    "small": "img/2026-12-08/b9320e5bf0c1bb777d46-640.webp"
    },
    "video": null,
    "verification": {
